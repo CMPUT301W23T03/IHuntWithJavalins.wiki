@@ -1,3 +1,3 @@
 # Welcome to the IHuntWithJavalins wiki!
-# Team Members:
+##  Team Members:
 Brandon Hoynick - hobranan
