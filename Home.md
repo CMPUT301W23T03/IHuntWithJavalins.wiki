@@ -1,3 +1,3 @@
 # Welcome to the IHuntWithJavalins wiki!
-##  Team Members:
-Brandon Hoynick - hobranan
+##  Team Members (listed by GithubName - FullName - CCID):
+hobranan - Brandon Hoynick - hoynick
