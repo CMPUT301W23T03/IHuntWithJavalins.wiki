@@ -13,7 +13,7 @@
 <ul> 
 <li> Part 1 </li>
 <ul> 
-<li> [team.txt] (https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/main/doc/team.txt) </li>
+<li>[team](https://www.markdownguide.org/basic-syntax/) </li>
 </ul>
 
 <li> Part 2 </li>
