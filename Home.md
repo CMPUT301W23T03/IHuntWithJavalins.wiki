@@ -8,12 +8,11 @@
 |    |    |    |
 |    |    |    |
 |    |    |    |
-
 ## Project Deliverables:
 <ul> 
 <li> Part 1 </li>
 <ul> 
-<li>[team](https://www.markdownguide.org/basic-syntax/) </li>
+<li><a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/main/doc/team.txt">team.txt</a> </li>
 </ul>
 
 <li> Part 2 </li>
