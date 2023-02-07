@@ -1,5 +1,10 @@
 # Welcome to the IHuntWithJavalins wiki!
-##  Team Members (listed by GithubName - FullName - CCID):
-hobranan - Brandon Hoynick - hoynick
-
-hblow - Harrison Low - hblow
+##  Team Members:
+| Github Name | Full Name | CCID |
+| ----------- | --------- | ---- |
+|hobranan | Brandon Hoynick | hoynick |
+|hblow | Harrison Low | hblow |
+|    |    |    |
+|    |    |    |
+|    |    |    |
+|    |    |    |
