@@ -13,7 +13,7 @@
 <ul> 
 <li> Part 1 </li>
 <ul> 
-<li> Placeholder </li>
+<li> [team.txt] (https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/main/doc/team.txt) </li>
 </ul>
 
 <li> Part 2 </li>
