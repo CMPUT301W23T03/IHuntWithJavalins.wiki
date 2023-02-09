@@ -8,7 +8,6 @@
 |amoghmpanhale | Amogh Panhale |panhale |
 |    |    |    |
 |    |    |    |
-|    |    |    |
 ## Project Deliverables:
 <ul> 
 <li> Part 1 </li>
