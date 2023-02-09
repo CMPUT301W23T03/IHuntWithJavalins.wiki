@@ -5,6 +5,7 @@
 |hobranan | Brandon Hoynick | hoynick |
 |hblow | Harrison Low | hblow |
 |VirajCommits    |Viraj Murab    |murab    |
+|amoghmpanhale | Amogh Panhale |panhale |
 |    |    |    |
 |    |    |    |
 |    |    |    |
