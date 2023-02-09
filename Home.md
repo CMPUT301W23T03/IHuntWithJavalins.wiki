@@ -6,6 +6,7 @@
 |hblow | Harrison Low | hblow |
 |VirajCommits    |Viraj Murab    |murab    |
 |amoghmpanhale | Amogh Panhale |panhale |
+|KShah10 | Khushi Shah |khushi3 |
 |    |    |    |
 |    |    |    |
 ## Project Deliverables:
