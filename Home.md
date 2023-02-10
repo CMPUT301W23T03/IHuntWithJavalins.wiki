@@ -8,7 +8,6 @@
 |amoghmpanhale | Amogh Panhale |panhale |
 |KShah10 | Khushi Shah |khushi3 |
 |    |    |    |
-|    |    |    |
 ## Project Deliverables:
 <ul> 
 <li> Part 1 </li>
