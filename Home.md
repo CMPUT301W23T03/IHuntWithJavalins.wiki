@@ -17,7 +17,7 @@
 
 <li> Part 2 </li>
 <ul> 
-<li> Placeholder </li>
+<li> <a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/main/doc/team.txt">User Stories</a> </li>
 </ul>
 
 <li> Part 3 </li>
