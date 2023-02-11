@@ -6,9 +6,9 @@
 <li> Place screenshots of each activity/fragment here (for everything).</li>
 <li> We can spread out the Main into subsections (like each tab: profile, search nearby, my main page / points page, etc.) later. </li>
 </ul>
-![image](https://user-images.githubusercontent.com/90360189/218282349-64ca1401-b54a-4d07-91f8-9ad372f1df79.png)
-![image](https://user-images.githubusercontent.com/90360189/218282354-79a96666-3743-4193-b438-2e026e1b9e97.png)
-![image](https://user-images.githubusercontent.com/90360189/218282355-b5473187-0474-48e7-82dc-fbed678546e4.png)
+![image](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/main/doc/images/screen_deleteCodeConfirm.png)
+![image](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/main/doc/images/screen_deleteCodeConfirm.png)
+![image](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/main/doc/images/screen_deleteCodeConfirm.png)
 
 
 
