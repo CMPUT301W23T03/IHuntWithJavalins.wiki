@@ -12,7 +12,7 @@
 <ul> 
 <li> Part 1 </li>
 <ul> 
-<li><a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/main/doc/User_Stories.txt">team.txt</a> </li>
+<li><a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/main/doc/userStories.txt">team.txt</a> </li>
 </ul>
 
 <li> Part 2 </li>
