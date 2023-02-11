@@ -1,5 +1,5 @@
 # User stories detailing rationale
-### Player
+## Player
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 01.01.01 |
@@ -35,7 +35,7 @@
 | User Story ID | US 01.07.01 |
 | Description   | As a player, I want to see other player’s profiles. |
 
-### Game QR Codes
+## Game QR Codes
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 02.01.01 |
@@ -66,7 +66,7 @@
 | User Story ID | US 02.06.01 |
 | Description   | As a player, I want to see a visual representation of a QR code relatively unique to that QR code. |
 
-### Player profile
+## Player profile
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 04.01.01 |
@@ -77,7 +77,7 @@
 | User Story ID | US 04.02.01  |
 | Description   | As a player, I do not want to log into my application using a username and password as my device can identify me. |
 
-### Searching
+## Searching
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 05.01.01  |
