@@ -6,10 +6,7 @@
 <li> Place screenshots of each activity/fragment here (for everything).</li>
 <li> We can spread out the Main into subsections (like each tab: profile, search nearby, my main page / points page, etc.) later. </li>
 </ul>
-![image](https://github.com/CMPUT301W23T03/IHuntWithJavalins/main/doc/images/screen_deleteCodeConfirm.png)
-![image](https://github.com/CMPUT301W23T03/IHuntWithJavalins/main/doc/images/screen_deleteCodeConfirm.png)
-![image](https://github.com/CMPUT301W23T03/IHuntWithJavalins/main/doc/images/screen_deleteCodeConfirm.png)
-
+![deleteCodeConfirm](doc/images/screen_deleteCodeConfirm.png)
 
 
 # Story Board Use Case Flow Diagrams:
