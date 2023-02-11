@@ -66,7 +66,14 @@
 | User Story ID | US 02.06.01 |
 | Description   | As a player, I want to see a visual representation of a QR code relatively unique to that QR code. |
 
+## Player profile
+| Type        | Description  | 
+| ------------|:-------------|
+| User Story ID | US 04.01.01 |
+| Description   | As a player, I want a profile with a unique username and my contact information. |
 
-
-
+| Type        | Description  | 
+| ------------|:-------------|
+| User Story ID | US 04.02.01  |
+| Description   | As a player, I do not want to log into my application using a username and password as my device can identify me. |
 
