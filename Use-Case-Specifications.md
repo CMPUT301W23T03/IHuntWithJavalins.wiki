@@ -1,5 +1,5 @@
 # User stories detailing rationale
-### Player
+## Player
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | 01.01.01 |
