@@ -9,7 +9,7 @@
 </ul>
 
 ![image](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/c486794ed89cc0487045e420e6d1d16124427be4/doc/images/screen_deleteCodeConfirm.png)
-Place screenshots of each activity/fragment here (for everything).
+Place screenshots of each activity/fragment here (for everything). Place screenshots of each activity/fragment here (for everything). Place screenshots of each activity/fragment here (for everything).
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/c486794ed89cc0487045e420e6d1d16124427be4/doc/images/screen_deleteCodeConfirm.png)
 Place screenshots of each activity/fragment here (for everything).
 ![image](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/c486794ed89cc0487045e420e6d1d16124427be4/doc/images/screen_deleteCodeConfirm.png)
