@@ -17,7 +17,7 @@
 
 <li> Part 2 </li>
 <ul> 
-<li> <a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/main/doc/userStories.txt">User Stories</a> </li>
+<li> <a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Use-Case-Specifications">Use Case Specifications</a> </li>
 </ul>
 
 <li> Part 3 </li>
