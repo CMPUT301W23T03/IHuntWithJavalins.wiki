@@ -35,4 +35,5 @@
 ## Group Meeting Log
 <ul> 
 <li><a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/In-Lab-Meeting-1">In-Lab Meeting 1</a> </li>
+<li><a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Out-of-Lab-Meeting-1">Out of Lab Meeting 1</a></li>
 </ul>
