@@ -1,1 +1,1 @@
-# Hi!
+# User stories detailing rationale
