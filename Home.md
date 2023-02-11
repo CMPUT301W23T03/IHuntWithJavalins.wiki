@@ -7,7 +7,7 @@
 |VirajCommits    |Viraj Murab    |murab    |
 |amoghmpanhale | Amogh Panhale |panhale |
 |KShah10 | Khushi Shah |khushi3 |
-|    |    |    |
+|TannerLH    |Tanner Heise    |tlh    |
 ## Project Deliverables:
 <ul> 
 <li> Part 1 </li>
