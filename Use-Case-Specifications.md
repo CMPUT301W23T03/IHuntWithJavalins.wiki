@@ -121,3 +121,15 @@
 | ------------|:-------------|
 | User Story ID | US 09.01.01 |
 | Description   | As an owner, I don’t want to store big images online. |
+
+## Use Cases
+| Type        | Description  | 
+| ------------|:-------------|
+| User Case | UC XX.XX.XX |
+| Use Case Name   | XXXXX |
+| Participating Actors | XXXXX |
+| Goal   | XXXXX |
+| Trigger   | XXXXX |
+| Precondition   | XXXXX |
+| Postcondition   | XXXXX |
+| Basic Flow   | XXXXX |
