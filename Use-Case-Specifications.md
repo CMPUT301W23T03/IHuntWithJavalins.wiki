@@ -144,3 +144,14 @@
 | Precondition   | The player has an account and a usable camera on their mobile phone |
 | Postcondition   | The player's account now has a new QR code added |
 | Basic Flow   | <ol><li>The player selects "Add Code"</li><li>The player aligns their phone's camera to the QR code they want to scan </li><li>The game reads the QR code and displays a message to add it to the players account</li><li>After confirmation, the QR code is added to the players account</li></ol>|
+
+| Type        | Description  | 
+| ------------|:-------------|
+| User Case | UC 01.02.01 |
+| Use Case Name   | Viewing added QR codes |
+| Participating Actors | Player |
+| Goal   | The player is able to view the QR codes added to their account |
+| Trigger   | The player selects the option to view their account details |
+| Precondition   | The player is logged into their account and has added QR codes |
+| Postcondition   | The player is able to view all the QR codes they have added to their account |
+| Basic Flow   | <ol><li>The player selects the option to view their account details</li><li>The game displays a list of all the QR codes that have been scanned by the player</li></ol>|
