@@ -1,6 +1,5 @@
-# User Interface Screen Descriptions:
-
-## Main (all basic tab screens and settings)
+# User Interface Screens and Descriptions:
+## Diagrams of the different layouts of the application's user interface (and dialogs); includes comments describing the important elements. The diagrams have references to the relevant requirements and show how they are all covered.
 
 <ul>
 <li> Place screenshots of each activity/fragment here (for everything).</li>
@@ -59,9 +58,9 @@
 1. We are able to comment on the generated picture <US 02.06.01>
 2. This page gives us the option to remove the generated code <US 01.03.01, US 09.01.01>
 
-# Story Board Use Case Flow Diagrams:
+# Storyboard Use-Case Sequence Diagrams:
 
-## Main
+##  Diagrams of storyboard sequences in application; includes transitions between different states of the user interface (caused by the user manipulating the controls or providing input). The diagrams have references of the relevant requirements and show how they are all covered.
 
 <ul>
 <li> Places screenshots of each use case flow graph (for everything).</li>
