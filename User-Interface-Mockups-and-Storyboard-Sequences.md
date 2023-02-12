@@ -66,7 +66,7 @@
 <li> We can spread out the Main into subsections (like specific use cases  categories: i want to login/sign up, logout; i want to check scoreboards; i want to see my history of code; etc.) later. </li>
 </ul>
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/Login_flow.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/43092163100624888c5f9c365686a81abfe0497b/doc/New_Images/storyboard_signupORlogin.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/Qr_scan_flow.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/geolocation.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/my_codes_flow.png)
