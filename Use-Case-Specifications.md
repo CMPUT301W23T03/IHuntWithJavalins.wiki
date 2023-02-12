@@ -143,4 +143,4 @@
 | Trigger   | The player clicks the button to add a new QR code |
 | Precondition   | The player has an account and a usable camera on their mobile phone |
 | Postcondition   | The player's account now has a new QR code added |
-| Basic Flow   | <ol><li>The player selects "Add Code"</li><li>The player aligns their phone's camera to the QR code they want to scan </li></ol>|
+| Basic Flow   | <ol><li>The player selects "Add Code"</li><li>The player aligns their phone's camera to the QR code they want to scan </li><>li>The game reads the QR code and displays a message to add it to the players account</li><li>After confirmation, the QR code is added to the players account</li></ol>|
