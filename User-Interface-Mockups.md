@@ -1,4 +1,4 @@
-# Story Board Screen Descriptions:
+# User Interface Screen Descriptions:
 
 ## Main (all basic tab screens and settings)
 
