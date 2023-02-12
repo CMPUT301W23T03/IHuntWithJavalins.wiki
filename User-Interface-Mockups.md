@@ -25,39 +25,39 @@
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6dd71738b3c64271a53eaf75982a0aedc35c48ab/doc/New_Images/Scoreboard.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6dd71738b3c64271a53eaf75982a0aedc35c48ab/doc/New_Images/additional_info.png)
 1. This page displays scoreboard and we are also able to search different Ids <US 01.04.01, US 01.07.01>
-2. Can see additional information of users  <US 05.01.01, US 05.02.01>
+2. Can see additional information of users  <US 05.01.01, US 05.02.01, US 02.03.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/e3ec0e9ffad597e5f29339542d933ac23e40ab70/doc/New_Images/points.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/114444858dc75e24975538efb8829d7981b9fb14/doc/New_Images/date_acquired.png)
-1. This page has different code names sorted by points in descending order (QR code with most points are on top).
+1. This page has different code names sorted by points in descending order (QR code with most points are on top). <US 01.04.01, US 07.01.01, US 07.02.01>
 2. This page has different code names sorted by points in ascending order and the dates when acquired.
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/114444858dc75e24975538efb8829d7981b9fb14/doc/New_Images/sort_by_scan.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/e3ec0e9ffad597e5f29339542d933ac23e40ab70/doc/New_Images/sort_by_name.png)
 
 3. This page has different code names sorted by whether QR code is scanned or not by the user. (If scanned Then On Top of page)
-4. This page has different code names sorted by ascending order and whether code is scanned by the user.
+4. This page has different code names sorted by ascending order of names and whether code is scanned by the user. <US 02.05.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/abfeef59ec3076261650de421900e2703df4a0e8/doc/New_Images/QR_map.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/scanning_image.png)
-1. This page shows us where the users current location is (Purple) and shows the locations of other QR codes
-2. Scans for the QR code
+1. This page shows us where the users current location is (Purple) and shows the locations of other QR codes (Orange) <US 05.02.01, US 06.01.01, US 08.02.01>
+2. Scans for the QR code, but doesn't record actual code <US 08.01.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/not_valid_code.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/valid_code.png)
 1. This page indicated the QR code scanned is invalid
-2. This page indicated the QR code scanned is valid
+2. This page indicated the QR code scanned is valid <US 02.01.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/94ab38206e518e613f5f1bbb3e1e221eee8c6e26/doc/New_Images/generated_pic.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b2180ec18e5e2297e694049adde83fbfb03b884c/doc/New_Images/score_board_again.png)
 1. This page generates the picture and shows points
-2. More information regarding name, points, and comments given
+2. More information regarding name, points, and comments given <US 02.02.01, US 02.04.01>
 
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b2180ec18e5e2297e694049adde83fbfb03b884c/doc/New_Images/comment.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/82189ff237841b598796e88fa6578762040f5ba7/doc/New_Images/remove_code.png)
-1. We are able to comment on the generated picture
-2. This page gives us the option to remove the generated code 
+1. We are able to comment on the generated picture <US 02.06.01>
+2. This page gives us the option to remove the generated code <US 01.03.01, US 09.01.01>
 
 # Story Board Use Case Flow Diagrams:
 
