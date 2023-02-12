@@ -167,3 +167,14 @@
 | Postcondition   | The player is able view an updated list of their QR codes that excludes removed ones |
 | Basic Flow   | <ol><li>The player navigates to their account page</li><li>The player selects the option to remove QR codes</li><li>The game displays a list of all the QR codes that have been scanned by the player</li><li>The player selects the QR code(s) they want to remove</li><li>The player confirms that they want to remove the codes</li><li>The game removes the QR codes from the associated database for the players account</li></ol>|
 
+| Type        | Description  | 
+| ------------|:-------------|
+| User Case | UC 01.07.01 |
+| Use Case Name   | View profiles of other players |
+| Participating Actors | Player |
+| Goal   | The player  |
+| Trigger   | The player selects the option to remove a QR code on their account page |
+| Precondition   | The player is logged into their account and has added QR codes |
+| Postcondition   | The player is able view an updated list of their QR codes that excludes removed ones |
+| Basic Flow   | <ol><li>The player navigates to their account page</li><li>The player selects the option to remove QR codes</li><li>The game displays a list of all the QR codes that have been scanned by the player</li><li>The player selects the QR code(s) they want to remove</li><li>The player confirms that they want to remove the codes</li><li>The game removes the QR codes from the associated database for the players account</li></ol>|
+
