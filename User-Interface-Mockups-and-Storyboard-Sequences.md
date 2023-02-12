@@ -67,11 +67,14 @@
 </ul>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/43092163100624888c5f9c365686a81abfe0497b/doc/New_Images/storyboard_signupORlogin.png)
+* Example storyboard text.
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7a67bd2909ae557b720333dd01660a545c86ae22/doc/New_Images/Qr_scan_flow.png)
-
+* Example storyboard text.
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/1c9ac4f680a18747c3e85e48b066890fc75fff63/doc/New_Images/storyboard_geolocation.png)
+* Example storyboard text.
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7a67bd2909ae557b720333dd01660a545c86ae22/doc/New_Images/my_codes_flow.png)
-
+* Example storyboard text.
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/navigation.png)
+* Example storyboard text.
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/1c9ac4f680a18747c3e85e48b066890fc75fff63/doc/New_Images/storyboard_profile.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/43092163100624888c5f9c365686a81abfe0497b/doc/New_Images/profile_flow.png)
+* Example storyboard text.
