@@ -82,7 +82,7 @@
 
 * Example storyboard text.
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/navigation.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/82fa800328d68110f1b39fd584cacb4dac22a9c9/doc/New_Images/storyboard_autologinANDnavigator.png)
 
 * Example storyboard text.
 
