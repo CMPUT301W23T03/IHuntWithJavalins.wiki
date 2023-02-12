@@ -29,10 +29,12 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fc38b1f02a4fdd608c31a9b78e8dabd002fae42a/doc/images/sort_by_points.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fc38b1f02a4fdd608c31a9b78e8dabd002fae42a/doc/images/date_acquired.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fc38b1f02a4fdd608c31a9b78e8dabd002fae42a/doc/images/sort_by_scanned.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fc38b1f02a4fdd608c31a9b78e8dabd002fae42a/doc/images/sort_by_all.png)
 1. This page has different code names sorted by points in descending order (QR code with most points are on top).
 2. This page has different code names sorted by points in ascending order and the dates when acquired.
+
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fc38b1f02a4fdd608c31a9b78e8dabd002fae42a/doc/images/sort_by_scanned.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fc38b1f02a4fdd608c31a9b78e8dabd002fae42a/doc/images/sort_by_all.png)
+
 3. This page has different code names sorted by whether QR code is scanned or not by the user. (If scanned Then On Top of page)
 4. This page has different code names sorted by ascending order and whether code is scanned by the user.
 
