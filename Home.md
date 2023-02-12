@@ -17,7 +17,7 @@
 
 <li> Part 2 </li>
 <ul> 
-<li> <a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Use-Case-Specifications">Use Case Specifications</a> </li>
+<li> <a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Use-Case-Specifications">User Stories</a> </li>
 <li> <a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Project-Description-CRC-Cards">Project Description CRC Cards</a></li>
 </ul>
 
