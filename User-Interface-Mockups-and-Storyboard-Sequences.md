@@ -70,19 +70,19 @@
 
 * Example storyboard text.
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/af318f60245bd4d8122c8e597d2f99f692d0063e/doc/New_Images/storyboard_scanCodeANDmoreinfoANDcomment.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/82fa800328d68110f1b39fd584cacb4dac22a9c9/doc/New_Images/storyboard_autologinANDnavigator.png)
 
 * Example storyboard text.
+
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/af318f60245bd4d8122c8e597d2f99f692d0063e/doc/New_Images/storyboard_scanCodeANDmoreinfoANDcomment.png)
+
+* Sign-up/Login screens.
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/1c9ac4f680a18747c3e85e48b066890fc75fff63/doc/New_Images/storyboard_geolocation.png)
 
 * Example storyboard text.
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/16d975856666682fe9000ce69d45fdc944a7bb6d/doc/New_Images/storyboard_myCodesANDremove.png)
-
-* Example storyboard text.
-
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/82fa800328d68110f1b39fd584cacb4dac22a9c9/doc/New_Images/storyboard_autologinANDnavigator.png)
 
 * Example storyboard text.
 
