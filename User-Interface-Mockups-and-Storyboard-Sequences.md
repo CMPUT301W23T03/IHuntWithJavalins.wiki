@@ -19,7 +19,7 @@
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9b20b1e9fdc6cf5dee6a07c8688b63a6863d1bf8/doc/New_Images/after_login.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9b20b1e9fdc6cf5dee6a07c8688b63a6863d1bf8/doc/New_Images/add_QR_code.png)
 1. This screen is the landing page once logged in. This is where the users name, total points till now, and total codes scanned showed. By clicking "Add code" we can scan QR codes. <US 01.02.01, US 01.05.01, US 01.06.01>
-2. Can take picture of QR code <US 01.01.01>
+2. Can take picture of QR code ('grey rectangle with white-gridlines' represents the camera's view). <US 01.01.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6dd71738b3c64271a53eaf75982a0aedc35c48ab/doc/New_Images/Scoreboard.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6dd71738b3c64271a53eaf75982a0aedc35c48ab/doc/New_Images/additional_info.png)
