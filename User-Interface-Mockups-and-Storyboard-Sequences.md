@@ -65,3 +65,6 @@
 <li> Places screenshots of each use case flow graph (for everything).</li>
 <li> We can spread out the Main into subsections (like specific use cases  categories: i want to login/sign up, logout; i want to check scoreboards; i want to see my history of code; etc.) later. </li>
 </ul>
+
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/Login_flow.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/82189ff237841b598796e88fa6578762040f5ba7/doc/New_Images/remove_code.png)
