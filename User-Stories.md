@@ -32,7 +32,7 @@
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 01.07.01 |
-| Description   | As a player, I want to see game-wide high scores (highest scoring QR codes, the most QR codes, the highest sum of QR codes, highest scoring QR codes in a region) of all players. |
+| Description   | As a player, I want to see other player’s profiles |
 
 # Game QR Codes
 | Type        | Description  | 
@@ -97,7 +97,7 @@
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 07.01.01  |
-| Description   | As a player, I want to see game-wide high scores of all players. |
+| Description   | As a player, I want to see game-wide high scores (highest scoring QR codes, the most QR codes, the highest sum of QR codes, highest scoring QR codes in a region) of all players. |
 
 | Type        | Description  | 
 | ------------|:-------------|
