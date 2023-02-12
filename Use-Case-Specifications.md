@@ -133,3 +133,14 @@
 | Precondition   | XXXXX |
 | Postcondition   | XXXXX |
 | Basic Flow   | XXXXX |
+
+| Type        | Description  | 
+| ------------|:-------------|
+| User Case | UC 01.01.01 |
+| Use Case Name   | Adding QR codes to the account |
+| Participating Actors | Player |
+| Goal   | The is able to add QR codes to their account |
+| Trigger   | The player clicks the button to add a new QR code |
+| Precondition   | The player has an account and a usable camera on their mobile phone |
+| Postcondition   | The player's account now has a new QR code added |
+| Basic Flow   | 1. The player selects "Add Code" 2. The player aligns their phone's camera to the QR code they want to scan|
