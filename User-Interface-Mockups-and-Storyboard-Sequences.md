@@ -70,7 +70,7 @@
 
 * Example storyboard text.
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7a67bd2909ae557b720333dd01660a545c86ae22/doc/New_Images/Qr_scan_flow.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/af318f60245bd4d8122c8e597d2f99f692d0063e/doc/New_Images/storyboard_scanCodeANDmoreinfoANDcomment.png)
 
 * Example storyboard text.
 
