@@ -1,5 +1,4 @@
-# User stories detailing rationale
-## Player
+# Player
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 01.01.01 |
@@ -35,7 +34,7 @@
 | User Story ID | US 01.07.01 |
 | Description   | As a player, I want to see other player’s profiles. |
 
-## Game QR Codes
+# Game QR Codes
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 02.01.01 |
@@ -66,7 +65,7 @@
 | User Story ID | US 02.06.01 |
 | Description   | As a player, I want to see a visual representation of a QR code relatively unique to that QR code. |
 
-## Player profile
+# Player profile
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 04.01.01 |
@@ -77,7 +76,7 @@
 | User Story ID | US 04.02.01  |
 | Description   | As a player, I do not want to log into my application using a username and password as my device can identify me. |
 
-## Searching
+# Searching
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 05.01.01  |
@@ -88,13 +87,13 @@
 | User Story ID | US 05.02.01  |
 | Description   | As a player, I want to search for nearby QR codes by using geolocation. |
 
-## Location
+# Location
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 06.01.01  |
 | Description   | As a player, I want to see a map of geo-locations of nearby QR codes. |
 
-## Scoring
+# Scoring
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 07.01.01  |
@@ -105,7 +104,7 @@
 | User Story ID | US 07.02.01  |
 | Description   | As a player, I want an estimate of my ranking for the highest scoring unique QR code. |
 
-## Privacy
+# Privacy
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 08.01.01  |
@@ -116,65 +115,8 @@
 | User Story ID | US 08.02.01  |
 | Description   | As a player, I want to be able to decline recording geolocation for privacy reasons. |
 
-## Owner
+# Owner
 | Type        | Description  | 
 | ------------|:-------------|
 | User Story ID | US 09.01.01 |
 | Description   | As an owner, I don’t want to store big images online. |
-
-## Use Cases
-| Type        | Description  | 
-| ------------|:-------------|
-| User Case | UC XX.XX.XX |
-| Use Case Name   | XXXXX |
-| Participating Actors | XXXXX |
-| Goal   | XXXXX |
-| Trigger   | XXXXX |
-| Precondition   | XXXXX |
-| Postcondition   | XXXXX |
-| Basic Flow   | XXXXX |
-
-| Type        | Description  | 
-| ------------|:-------------|
-| User Case | UC 01.01.01 |
-| Use Case Name   | Adding QR codes to the account |
-| Participating Actors | Player |
-| Goal   | The is able to add QR codes to their account |
-| Trigger   | The player clicks the button to add a new QR code |
-| Precondition   | The player has an account and a usable camera on their mobile phone |
-| Postcondition   | The player's account now has a new QR code added |
-| Basic Flow   | <ol><li>The player selects "Add Code"</li><li>The player aligns their phone's camera to the QR code they want to scan </li><li>The game reads the QR code and displays a message to add it to the players account</li><li>After confirmation, the QR code is added to the players account</li></ol>|
-
-| Type        | Description  | 
-| ------------|:-------------|
-| User Case | UC 01.02.01 |
-| Use Case Name   | Viewing added QR codes |
-| Participating Actors | Player |
-| Goal   | The player is able to view the QR codes added to their account |
-| Trigger   | The player selects the option to view their account details |
-| Precondition   | The player is logged into their account and has added QR codes |
-| Postcondition   | The player is able to view all the QR codes they have added to their account |
-| Basic Flow   | <ol><li>The player selects the option to view their account details</li><li>The game displays a list of all the QR codes that have been scanned by the player</li></ol>|
-
-| Type        | Description  | 
-| ------------|:-------------|
-| User Case | UC 01.03.01 |
-| Use Case Name   | Removing QR codes |
-| Participating Actors | Player |
-| Goal   | The player is able to remove QR codes |
-| Trigger   | The player selects the option to remove a QR code on their account page |
-| Precondition   | The player is logged into their account and has added QR codes |
-| Postcondition   | The player is able view an updated list of their QR codes that excludes removed ones |
-| Basic Flow   | <ol><li>The player navigates to their account page</li><li>The player selects the option to remove QR codes</li><li>The game displays a list of all the QR codes that have been scanned by the player</li><li>The player selects the QR code(s) they want to remove</li><li>The player confirms that they want to remove the codes</li><li>The game removes the QR codes from the associated database for the players account</li></ol>|
-
-| Type        | Description  | 
-| ------------|:-------------|
-| User Case | UC 01.07.01 |
-| Use Case Name   | View profiles of other players |
-| Participating Actors | Player |
-| Goal   | The player  |
-| Trigger   | The player selects the option to remove a QR code on their account page |
-| Precondition   | The player is logged into their account and has added QR codes |
-| Postcondition   | The player is able view an updated list of their QR codes that excludes removed ones |
-| Basic Flow   | <ol><li>The player navigates to their account page</li><li>The player selects the option to remove QR codes</li><li>The game displays a list of all the QR codes that have been scanned by the player</li><li>The player selects the QR code(s) they want to remove</li><li>The player confirms that they want to remove the codes</li><li>The game removes the QR codes from the associated database for the players account</li></ol>|
-
