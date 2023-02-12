@@ -1,4 +1,4 @@
-# User Interface Screens and Descriptions:
+# User Interface Screens and Descriptions
 * Diagrams of the different layouts of the application's user interface (and dialogs); includes comments describing the important elements. The diagrams have references to the relevant requirements and show how they are all covered.
 
 <ul>
@@ -58,7 +58,7 @@
 1. We are able to comment on the generated picture <US 02.06.01>
 2. This page gives us the option to remove the generated code <US 01.03.01, US 09.01.01>
 
-# Storyboard Use-Case Sequence Diagrams:
+# Storyboard Use-Case Sequence Diagrams
 * Diagrams of storyboard sequences in application; includes transitions between different states of the user interface (caused by the user manipulating the controls or providing input). The diagrams have references of the relevant requirements and show how they are all covered.
 
 <ul>
