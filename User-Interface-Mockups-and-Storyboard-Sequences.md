@@ -67,4 +67,9 @@
 </ul>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/Login_flow.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/82189ff237841b598796e88fa6578762040f5ba7/doc/New_Images/remove_code.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/Qr_scan_flow.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/geolocation.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/my_codes_flow.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/a4be4ec28bf433850424a9c4994628de5439dc63/doc/New_Images/navigation.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/43092163100624888c5f9c365686a81abfe0497b/doc/New_Images/scoreboard_flow.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/43092163100624888c5f9c365686a81abfe0497b/doc/New_Images/profile_flow.png)
