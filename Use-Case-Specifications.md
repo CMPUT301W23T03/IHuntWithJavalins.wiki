@@ -158,7 +158,7 @@
 
 | Type        | Description  | 
 | ------------|:-------------|
-| User Case | UC 01.02.01 |
+| User Case | UC 01.03.01 |
 | Use Case Name   | Removing QR codes |
 | Participating Actors | Player |
 | Goal   | The player is able to remove QR codes |
