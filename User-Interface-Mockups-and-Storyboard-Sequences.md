@@ -7,7 +7,7 @@
 </ul>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/3e7d72b6d55ce855a2d05850a691728af92df46b/doc/images/First_screen.png)
-* (Above picture): This is the first screen that will be displayed when app is run!  
+* (Above picture): This is the first screen that will be displayed when app is run! (image company logo from website [[https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/References--Citations--Licenses](1)] 
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8ef9597f89c00480f821ba7273837cbd54747205/doc/New_Images/Loginin_signup.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/3804799ced48c9aa9a280638530c103ddbe1d5e2/doc/New_Images/signup.png)
