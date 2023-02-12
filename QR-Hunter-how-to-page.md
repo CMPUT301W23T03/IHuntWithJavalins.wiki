@@ -1,4 +1,4 @@
-Placeholder for possible user manual. Our QRHunter QR-title-logo (on the app's title/starting page) will take you to this page.
+(EXTRA/NOT USED) Placeholder for possible user manual. Our QRHunter QR-title-logo (on the app's title/starting page) will take you to this page.
 By following that QR code, you just just got xx points!
 If you still need help with the app, follow the instructions to scan here to get your first (or second) QR code with xx points!
 
