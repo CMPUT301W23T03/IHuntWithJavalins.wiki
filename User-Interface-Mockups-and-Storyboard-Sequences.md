@@ -78,7 +78,7 @@
 
 * Example storyboard text.
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7a67bd2909ae557b720333dd01660a545c86ae22/doc/New_Images/my_codes_flow.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/16d975856666682fe9000ce69d45fdc944a7bb6d/doc/New_Images/storyboard_myCodesANDremove.png)
 
 * Example storyboard text.
 
