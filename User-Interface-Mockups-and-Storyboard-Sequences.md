@@ -44,7 +44,7 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/not_valid_code.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/valid_code.png)
-1. This page indicated the QR code scanned is invalid
+1. This page indicated the QR code scanned is invalid (barcode image reference: [[1](https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/References--Citations--Licenses)]
 2. This page indicated the QR code scanned is valid <US 02.01.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/94ab38206e518e613f5f1bbb3e1e221eee8c6e26/doc/New_Images/generated_pic.png)
