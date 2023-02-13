@@ -68,12 +68,16 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/43092163100624888c5f9c365686a81abfe0497b/doc/New_Images/storyboard_signupORlogin.png)
 
-* Start page with Sign-up/Login pages.
+* The start-page (app title page) will begin when you start the app; it will navigate to with Sign-up/Login screen (if you haven't signed up nor logged in).
+* The sign-up page asks for info like: username, email, password, phone number (for password reset extra security _(we can remove this is if outside the scope of our 301 project)_ ), and your regional location (for local scoreboard comparisons against other local players). 
+* The login page will ask for your username/email and password.  
+* Both sign-up and login prompts will navigate to the homescreen _(which will be explained in the following paragraph)_.
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/36b9176eb759bf25ef661920061be00413203164/doc/New_Images/storyboard_autologinANDnavigator.png)
 
-* Start page to homescreen (will transition automatically after the player previously logins/signups successfully); this app includes a permanently placed bottom quick-navigation banner button to give shortcuts for important screens (homescreen, camera for scanning codes, my code library, visual map of nearby codes, public scoreboards, and my profile page).
-* The homescreen is your base page. It includes a summary display of your total amount of points and codes; there is also a button for scanning a new code _(which will be described more below)_ .
+* When opening the app again after already being logged in, the start-page will automatically transition to your homescreen (no need to login again <US xx.xx.xx>).
+* The homescreen is your base page. It includes a summary display of your total amount of points and codes; there is also a button for scanning a new code _(which will be described more in the next paragraph section)_ .
+* This app also includes a permanently placed bottom quick-navigation banner button to give shortcuts for important screens (homescreen, camera for scanning codes, my code library, visual map of nearby codes, public scoreboards, and my profile page).
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/af318f60245bd4d8122c8e597d2f99f692d0063e/doc/New_Images/storyboard_scanCodeANDmoreinfoANDcomment.png)
 
