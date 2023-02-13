@@ -83,18 +83,18 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/16d975856666682fe9000ce69d45fdc944a7bb6d/doc/New_Images/storyboard_myCodesANDremove.png)
 
-* Your saved codes can be reached from the quick navigation button. Your code library consists of all your codes, which can be sorted by: point amount, name, and date acquired. Clicking on a specific code line/name, will bring up that code's info page _(with the same information as mentioned in a previous storyboard photo)_ 
+* Your saved codes can be reached from the quick-navigation button. Your code library consists of all your codes, which can be sorted by: point amount, name, and date acquired. Clicking on a specific code line/name, will bring up that code's info page _(with the same information as mentioned in a previous storyboard photo)_ 
 * The code's deletion button (if pressed) will do a secondary prompt to see if you are serious about deleting; this prevents you from accidentally deleting a code after an accidental delete button click.
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/1c9ac4f680a18747c3e85e48b066890fc75fff63/doc/New_Images/storyboard_geolocation.png)
 
-* A map of nearby codes can be reached from the homescreen's 'check map...' button, or, using a quick navigation button. The map shows your location pins and the location pins of nearby codes.
+* A map of nearby codes can be reached from the homescreen's 'check map...' button, or, using the quick-navigation button. The map shows your location pins and the location pins of nearby codes.
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6022b683895502e06ce89d1710e59c0d8d7de5b7/doc/New_Images/storyboard_scoreboardANDotherUsers.png)
 
-* The public scoreboard can be reached from the quick navigation button. He you can see the ratings of public user; this can be refined by: some locality (e.g. Edmonton, AB) or Everywhere. You can sort the scoreboard based on: total points, number of codes, highest single code value. You can also refine the scoreboard results based on a search of a username (in the top search bar).
+* The public scoreboard can be reached from the quick-navigation button. He you can see the ratings of public user; this can be refined by: some locality (e.g. Edmonton, AB) or Everywhere. You can sort the scoreboard based on: total points, number of codes, highest single code value. You can also refine the scoreboard results based on a search of a username (in the top search bar).
 * Clicking on a username's line/name will open up the user profile, which includes information like: date joined, their region, total points and place-rating, most codes and rating, and highest value code and rating. There is also a button to view a list of what codes this person has, this can be sorted by: point value, name, or whether-or-not you also have these codes (the red text means you don't have it).
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/1c9ac4f680a18747c3e85e48b066890fc75fff63/doc/New_Images/storyboard_profile.png)
 
-* Your profile can be reached from the quick navigation button. This shows you personal profile info, and your estimated scoreboard ratings and totals for categories of: total points, most codes, and highest value code.
+* Your profile can be reached from the quick-navigation button. This shows you personal profile info, and your estimated scoreboard ratings and totals for categories of: total points, most codes, and highest value code.
