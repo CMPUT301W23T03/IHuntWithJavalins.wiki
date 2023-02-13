@@ -5,7 +5,7 @@
 |Keep a relatively unique visual representation of QRCode| Player|
 |Keep a human readable name representation of QRCode| |
 |Keep a photo of QRCode item/location(Optional)| |
-|Keep geolocation of QRCode(Optional)| |
+|Keep geolocation of QRCode based on User GPS location(Optional)| |
 |Keep calculated score of QRCode| |
 |Keep comments on QRCode from Players| |
 ## QRCodeActivity
@@ -34,7 +34,7 @@
 ## QRCodeMapActivity
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Display local map based on Player geolocation|QRCode|
+|Display local map based on Player geolocation from GPS location|QRCode|
 |Display QRCodes data from QRCodeList on local map based on geolocation|Player|
 # Player
 ## Player
@@ -62,7 +62,7 @@
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Display owned QRCode from PlayerQRCodeList from Player|Player|
-|Allows user to sort by highest/lowest scoring, EDIT THIS LATER PLEASE !*(*!#&(*#&@&(!#|QRCodeActivity|
+|Allows user to sort by highest/lowest scoring, sort by QRCodes both Player and User own, and by date|QRCodeActivity|
 |Display if Player has scanned the same QRCode as user|PlayerController|
 |Brings up QRCodeActivity when clicking on QRCode||
 ## PlayerController
