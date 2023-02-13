@@ -59,7 +59,7 @@
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8ea43b5bb5f0c8eca95851ffa8c7173d74564ca6/doc/New_Images/storyboard_signupORlogin.png)
 
 * The start-page (app title page) will begin when you start the app; it will navigate to a Sign-up/Login screen (if you haven't signed up nor logged in).
-* The sign-up page asks for info like: username, email, password, phone number (for password reset extra security _(we can remove this is if outside the scope of our 301 project)_ ), and your regional location (for local scoreboard comparisons against other local players). 
+* The sign-up page asks for info like: username, email, password, phone number (for password reset extra security _(we can remove this is if outside the scope of our 301 project)_ ), and your regional location (for local scoreboard comparisons against other local players) <US 04.01.01>. 
 * The login page will ask for your username/email and password.  
 * Both sign-up and login prompts will navigate to the homescreen _(which will be explained in the following paragraph)_.
 
@@ -93,4 +93,4 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/1c9ac4f680a18747c3e85e48b066890fc75fff63/doc/New_Images/storyboard_profile.png)
 
-* Your profile can be reached from the quick-navigation button. This shows you personal profile info <US 04.01.01>, and your estimated scoreboard ratings and totals for categories of: total points, most codes, and highest value code <US 07.02.01>.
+* Your profile can be reached from the quick-navigation button. This shows you personal profile info, and your estimated scoreboard ratings and totals for categories of: total points, most codes, and highest value code <US 07.02.01>.
