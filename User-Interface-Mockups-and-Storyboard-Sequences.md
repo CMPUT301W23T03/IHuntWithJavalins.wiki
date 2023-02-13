@@ -71,11 +71,12 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7a75864aaf171b458f0b89fad7f84483b9d68e16/doc/New_Images/storyboard_scanCodeANDcamera1.png)
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/af318f60245bd4d8122c8e597d2f99f692d0063e/doc/New_Images/storyboard_scanCodeANDmoreinfoANDcomment.png)
-
 * You can begin the process to scan a code by clicking the 'scan...' button from the homescreen (or, alternatively, from the 'camera' button on the quick-navigation menu) <US 01.01.01>; the camera will start, you can aim at the code, and the app will produce possible prompts: a failure to recognize any codes (with helpful instructions), a success screen for catching a new code, and a redundancy confirmation screen for scanning a code you already had. 
 * Successful code scans will allow you to see: what the code hash is, the generated name for it <US 02.05.01>, the points amount, the image generated for it <US 02.06.01>, the option to save the geolocation of where you captured this, and the option to take a scenic photo (of anything) for this catch <US 02.01.01, US 08.02.01>. The code page WILL NOT record what the actual code-ID actually is (for privacy/security reasons; E.g. I want to scan and score my vaccine passport, but not have my passport number recorded on there)<US 08.01.01>.
 * The 'take geolocation' and 'take photo' options are setup as remembering-checkmarks so that it will remember the last given selection states for the next code scan, and still allow you to change them if you want during the next scan; Each saved code will have each of those saved options available (or not, if you selected not) when you review the code again.
+
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7a75864aaf171b458f0b89fad7f84483b9d68e16/doc/New_Images/storyboard_moreinfoANDcomment1.png)
+
 * You can touch the code picture/name after successfully scanning it (or click on the code name from your My Codes library _(explained in next section)_ ), to see further details of the code; This includes: generated name, picture (click name or picture to zoom in), hash code, point amount, date caught, any comments on this code (and a button to make comments) <US 02.02.01>, and a deletion button (if you want to remove this code). The buttons on the code's zoomed-in-photo page will allow you to view the geolocation and/or scenic-photo if you had their checkmarks selected during the code capture (or they would be greyed out, if you had them declined/unselected).
 * The code's generated image will be setup in a way that very little (or none) of database storage will be needed for keeping these images <US 09.01.01>.
 
