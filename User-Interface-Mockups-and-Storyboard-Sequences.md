@@ -16,7 +16,7 @@
 * (Above picture, middle): 2. Signup page -> Signing up with Email, Password and Phone#  <US 04.01.01>
 * (Above picture, right): 3. Login page -> Logging in with Username and Password <US 04.01.01>
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9b20b1e9fdc6cf5dee6a07c8688b63a6863d1bf8/doc/New_Images/after_login.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/62a047ffb2c3c2333ea7e6b9c44861b47712c410/doc/new/first_page.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9b20b1e9fdc6cf5dee6a07c8688b63a6863d1bf8/doc/New_Images/add_QR_code.png)
 1. This screen is the landing page once logged in. This is where the users name, total points till now, and total codes scanned showed. By clicking "Add code" we can scan QR codes. <US 01.02.01, US 01.05.01, US 01.06.01>
 2. Can take picture of QR code ('grey rectangle with white-gridlines' represents the camera's view). <US 01.01.01>
