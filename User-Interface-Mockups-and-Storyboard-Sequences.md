@@ -66,7 +66,7 @@
 <li> We can spread out the Main into subsections (like specific use cases  categories: i want to login/sign up, logout; i want to check scoreboards; i want to see my history of code; etc.) later. </li>
 </ul>
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/43092163100624888c5f9c365686a81abfe0497b/doc/New_Images/storyboard_signupORlogin.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8ea43b5bb5f0c8eca95851ffa8c7173d74564ca6/doc/New_Images/storyboard_signupORlogin.png)
 
 * The start-page (app title page) will begin when you start the app; it will navigate to with Sign-up/Login screen (if you haven't signed up nor logged in).
 * The sign-up page asks for info like: username, email, password, phone number (for password reset extra security _(we can remove this is if outside the scope of our 301 project)_ ), and your regional location (for local scoreboard comparisons against other local players). 
