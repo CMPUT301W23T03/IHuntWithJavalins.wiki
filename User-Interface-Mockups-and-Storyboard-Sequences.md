@@ -69,6 +69,8 @@
 * The homescreen is your base page. It includes a summary display of your total amount of points and codes <US 01.05.01, US 01.06.01>; there is also a button for scanning a new code _(which will be described more in the next paragraph section)_ .
 * This app also includes a permanently placed bottom quick-navigation banner button to give shortcuts for important screens (homescreen, camera for scanning codes, my code library, visual map of nearby codes, public scoreboards, and my profile page).
 
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7a75864aaf171b458f0b89fad7f84483b9d68e16/doc/New_Images/storyboard_scanCodeANDcamera1.png)
+
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/af318f60245bd4d8122c8e597d2f99f692d0063e/doc/New_Images/storyboard_scanCodeANDmoreinfoANDcomment.png)
 
 * You can begin the process to scan a code by clicking the 'scan...' button from the homescreen (or, alternatively, from the 'camera' button on the quick-navigation menu) <US 01.01.01>; the camera will start, you can aim at the code, and the app will produce possible prompts: a failure to recognize any codes (with helpful instructions), a success screen for catching a new code, and a redundancy confirmation screen for scanning a code you already had. 
