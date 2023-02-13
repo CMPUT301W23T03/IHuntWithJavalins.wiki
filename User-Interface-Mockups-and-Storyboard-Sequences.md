@@ -86,7 +86,7 @@
 
 * A map of nearby codes can be reached from the homescreen's 'check map...' button, or, using the quick-navigation button. The map shows your location pin and the location pins of nearby codes <US 05.02.01, US 06.01.01>.
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6022b683895502e06ce89d1710e59c0d8d7de5b7/doc/New_Images/storyboard_scoreboardANDotherUsers.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7a75864aaf171b458f0b89fad7f84483b9d68e16/doc/New_Images/storyboard_scoreboardANDotherUsers1.png)
 
 * The public scoreboard can be reached from the quick-navigation button. He you can see the ratings of public user; this can be refined by: some locality (e.g. Edmonton, AB) or Everywhere. You can sort the scoreboard based on: total points, number of codes, highest single code value <US 07.01.01>. You can also refine the scoreboard results based on a search of a username (in the top search bar) <US 05.01.01>.
 * Clicking on a username's line/name will open up their user profile <US 01.07.01>, which includes information like: date joined, their region, total points and place-rating, most codes and rating, and highest value code and rating. There is also a button to view a list of what codes this person has <US 02.03.01>, this can be sorted by: point value, name, or whether-or-not you also have these codes (the red text means you don't have it) <US 02.04.01>.
