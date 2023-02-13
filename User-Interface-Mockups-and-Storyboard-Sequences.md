@@ -68,24 +68,28 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/43092163100624888c5f9c365686a81abfe0497b/doc/New_Images/storyboard_signupORlogin.png)
 
-* Example storyboard text.
+* Start page with Sign-up/Login pages.
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/82fa800328d68110f1b39fd584cacb4dac22a9c9/doc/New_Images/storyboard_autologinANDnavigator.png)
 
-* Example storyboard text.
+* Start page to home screen (will transition automatically after the player previously logins/signups successfully); includes a bottom navigation banner button to allow quick navigational shortcuts to important screens (homescreen, camera for scanning codes, my code library, map of nearby codes, public scoreboards, and my profile page).
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/af318f60245bd4d8122c8e597d2f99f692d0063e/doc/New_Images/storyboard_scanCodeANDmoreinfoANDcomment.png)
 
-* Sign-up/Login screens.
-
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/1c9ac4f680a18747c3e85e48b066890fc75fff63/doc/New_Images/storyboard_geolocation.png)
-
-* Example storyboard text.
+* Process for scanning a code: On the homescreen you can select the scan button to open the camera and scan a code; possible prompts are: a failure to recognize any codes (with helpful instructions), a success screen for catching a new code, and a redundancy confirmation screen for scanning a code you already had. 
+* Successful code scans will allow you to see: what the code hash is, the generated name for it, the points amount, the image generated for it, the option to save the geolocation of where you captured this, and the option to take a scenic photo (of anything) for this catch. 
+* The 'take geolocation' and 'take photo' options are setup as remembering-checkmarks so that it will remember the last given selection states for the next code scan, and still allow you to change them if you want during the next scan; Each saved code will have each of those saved options available (or not, if you selected not) when you review the code again, the buttons will allow you to view the geolocation and/or scenic-photo if you selected (or they would be greyed out, if you had declined).
+* You can touch the code picture/name after successfully scanning it, or, clicking on the code name from your My Codes library, to see further details of the code; This includes: generated name, picture (click name or picture to zoom in), hash code, point amount, date caught, any comments on this code (and a button to make comments), and a deletion button (if you want to remove this code).
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/16d975856666682fe9000ce69d45fdc944a7bb6d/doc/New_Images/storyboard_myCodesANDremove.png)
 
-* Example storyboard text.
+* Your saved codes can be reached from the quick navigation button. Your code library consists of all your codes, which can be sorted by: point amount, name, and date acquired. Clicking on a specific code line/name, will bring up that code's info page _(with the same information as mentioned in a previous storyboard photo)_ 
+* The code's deletion button (if pressed) will do a secondary prompt to see if you are serious about deleting; this prevents you from accidentally deleting a code after an accidental delete button click.
+
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/1c9ac4f680a18747c3e85e48b066890fc75fff63/doc/New_Images/storyboard_geolocation.png)
+
+* A map of nearby codes can be reached from the homescreen's 'check map...' button, or, using a quick navigation button. The map shows your location pins and the location pins of nearby codes.
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/1c9ac4f680a18747c3e85e48b066890fc75fff63/doc/New_Images/storyboard_profile.png)
 
-* Example storyboard text.
+* Your profile can be reached from the quick navigation button. This shows you personal profile info and your estimated scoreboards for categories  of: total points, most codes, and highest value code.
