@@ -70,7 +70,7 @@
 
 * Start page with Sign-up/Login pages.
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/82fa800328d68110f1b39fd584cacb4dac22a9c9/doc/New_Images/storyboard_autologinANDnavigator.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/36b9176eb759bf25ef661920061be00413203164/doc/New_Images/storyboard_autologinANDnavigator.png)
 
 * Start page to homescreen (will transition automatically after the player previously logins/signups successfully); this app includes a permanently placed bottom quick-navigation banner button to give shortcuts for important screens (homescreen, camera for scanning codes, my code library, visual map of nearby codes, public scoreboards, and my profile page).
 * The homescreen is your base page. It includes a summary display of your total amount of points and codes; there is also a button for scanning a new code _(which will be described more below)_ .
