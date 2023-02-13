@@ -68,7 +68,7 @@
 * The login page will ask for your username/email and password.  
 * Both sign-up and login prompts will navigate to the homescreen _(which will be explained in the following paragraph)_.
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/36b9176eb759bf25ef661920061be00413203164/doc/New_Images/storyboard_autologinANDnavigator.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/62a047ffb2c3c2333ea7e6b9c44861b47712c410/doc/New_Images/storyboard_autologinANDnavigator1.png)
 
 * When opening the app again after already being logged in, the start-page will automatically transition to your homescreen (no need to login again <US xx.xx.xx>).
 * The homescreen is your base page. It includes a summary display of your total amount of points and codes; there is also a button for scanning a new code _(which will be described more in the next paragraph section)_ .
