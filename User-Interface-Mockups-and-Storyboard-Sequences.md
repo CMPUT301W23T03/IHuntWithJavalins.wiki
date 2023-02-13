@@ -22,7 +22,7 @@
 2. Can take picture of QR code ('grey rectangle with white-gridlines' represents the camera's view). <US 01.01.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6dd71738b3c64271a53eaf75982a0aedc35c48ab/doc/New_Images/Scoreboard.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6dd71738b3c64271a53eaf75982a0aedc35c48ab/doc/New_Images/additional_info.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/62a047ffb2c3c2333ea7e6b9c44861b47712c410/doc/new/1.7.1.png)
 1. This page displays scoreboard and we are also able to search different Ids <US 01.04.01, US 01.07.01>
 2. Can see additional information of users  <US 05.01.01, US 05.02.01, US 02.03.01>
 
