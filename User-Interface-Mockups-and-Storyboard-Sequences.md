@@ -21,8 +21,8 @@
 1. This page displays scoreboard and we are also able to search different Ids <US 01.04.01, US 01.07.01>
 2. Can see additional information of users  <US 05.01.01, US 05.02.01, US 02.03.01>
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/e3ec0e9ffad597e5f29339542d933ac23e40ab70/doc/New_Images/points.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/114444858dc75e24975538efb8829d7981b9fb14/doc/New_Images/date_acquired.png)
+![]()
+![]()
 1. This page has different code names sorted by points in descending order (QR code with most points are on top). <US 01.04.01, US 07.01.01, US 07.02.01>
 2. This page has different code names sorted by points in ascending order and the dates when acquired.
 
