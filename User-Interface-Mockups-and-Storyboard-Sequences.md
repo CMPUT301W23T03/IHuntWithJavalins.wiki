@@ -34,7 +34,7 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/abfeef59ec3076261650de421900e2703df4a0e8/doc/New_Images/QR_map.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/scanning_image.png)
-1. This page shows us where the users current location is (Purple) and shows the locations of other QR codes (Orange) <US 05.02.01, US 06.01.01, US 08.02.01>
+1. This page shows us where the users current location is (Purple) and shows the locations of other QR codes (Orange) <US 05.02.01, US 06.01.01, US 08.02.01> (map image reference [![4](https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/References--Citations--Licenses)])
 2. Scans for the QR code, but doesn't record actual code <US 08.01.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/not_valid_code.png)
