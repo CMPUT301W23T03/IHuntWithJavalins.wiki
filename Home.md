@@ -19,7 +19,7 @@
 <ul> 
 <li> <a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/User-stories">User Stories</a> </li>
 <li> <a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Project-Description-CRC-Cards">Project Description CRC Cards</a></li>
-<li> <a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/User-Interface-Mockups">User Interface Mockups</a></li>
+<li> <a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/User-Interface-Mockups-and-Storyboard-Sequences">User Interface Mockups</a></li>
 </ul>
 
 <li> Part 3 </li>
