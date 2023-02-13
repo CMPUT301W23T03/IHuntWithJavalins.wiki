@@ -6,6 +6,7 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8ef9597f89c00480f821ba7273837cbd54747205/doc/New_Images/Loginin_signup.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b4c2bd6c9c922971133f59de9aab5c0aa9d57366/doc/New_Images/signup.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b376910bce631c27b44daef0b702caedd6eafb5c/doc/New_Images/screenshot_signupsmall1.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/3804799ced48c9aa9a280638530c103ddbe1d5e2/doc/New_Images/Login.png)
 * (Above picture, left): 1. Page to signup or login -> Once signed up or logged in, this page will skipped after opening app again <US 04.02.01>
 * (Above picture, middle): 2. Signup page -> Signing up with Email, Password and Phone#  <US 04.01.01>
