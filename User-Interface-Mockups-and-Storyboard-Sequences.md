@@ -84,7 +84,7 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/1c9ac4f680a18747c3e85e48b066890fc75fff63/doc/New_Images/storyboard_geolocation.png)
 
-* A map of nearby codes can be reached from the homescreen's 'check map...' button, or, using the quick-navigation button. The map shows your location pins and the location pins of nearby codes <US 05.02.01, >.
+* A map of nearby codes can be reached from the homescreen's 'check map...' button, or, using the quick-navigation button. The map shows your location pin and the location pins of nearby codes <US 05.02.01, US 06.01.01>.
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6022b683895502e06ce89d1710e59c0d8d7de5b7/doc/New_Images/storyboard_scoreboardANDotherUsers.png)
 
