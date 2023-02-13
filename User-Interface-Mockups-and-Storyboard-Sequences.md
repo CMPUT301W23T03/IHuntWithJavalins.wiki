@@ -21,16 +21,16 @@
 1. This page displays scoreboard and we are also able to search different Ids <US 01.04.01, US 01.07.01>
 2. Can see additional information of users  <US 05.01.01, US 05.02.01, US 02.03.01>
 
-![]()
-![]()
-1. This page has different code names sorted by points in descending order (QR code with most points are on top). <US 01.04.01, US 07.01.01, US 07.02.01>
-2. This page has different code names sorted by points in ascending order and the dates when acquired.
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/70475f31bd388cd2f606d7f70e150aa43eb85e5f/doc/new/2.3.1.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/70475f31bd388cd2f606d7f70e150aa43eb85e5f/doc/new/2.4.1.png)
+1. This pages lets us browse QR codes that other players have scanned <US 02.03.01>
+2. This pages lets us check what other QR codes other players have scanned <US 02.04.01>
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/114444858dc75e24975538efb8829d7981b9fb14/doc/New_Images/sort_by_scan.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/e3ec0e9ffad597e5f29339542d933ac23e40ab70/doc/New_Images/sort_by_name.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6d94145d2dfa0da086781d1c8594824f8f76219e/doc/new/5.1.1.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/bd03d13818cfcf7947941743e5767dd99e9882a9/doc/new/2.5.1.png)
 
-3. This page has different code names sorted by whether QR code is scanned or not by the user. (If scanned Then On Top of page)
-4. This page has different code names sorted by ascending order of names and whether code is scanned by the user. <US 02.05.01>
+3. The player can search other player by username <US 05.01.01>
+4. This page has different code names <US 02.05.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/abfeef59ec3076261650de421900e2703df4a0e8/doc/New_Images/QR_map.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/scanning_image.png)
@@ -49,7 +49,7 @@
 
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b2180ec18e5e2297e694049adde83fbfb03b884c/doc/New_Images/comment.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/82189ff237841b598796e88fa6578762040f5ba7/doc/New_Images/remove_code.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fa4caa8639d391c769a4103b9f88b95fb5cb0100/doc/new/removie_code.png)
 1. We are able to comment on the generated picture <US 02.06.01>
 2. This page gives us the option to remove the generated code <US 01.03.01, US 09.01.01>
 
