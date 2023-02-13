@@ -1,11 +1,6 @@
 # User Interface Screens and Descriptions
 * Diagrams of the different layouts of the application's user interface (and dialogs); includes comments describing the important elements. The diagrams have references to the relevant requirements and show how they are all covered.
 
-<ul>
-<li> Place screenshots of each activity/fragment here (for everything).</li>
-<li> We can spread out the Main into subsections (like each tab: profile, search nearby, my main page / points page, etc.) later. </li>
-</ul>
-
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/3e7d72b6d55ce855a2d05850a691728af92df46b/doc/images/First_screen.png)
 * (Above picture): This is the first screen that will be displayed when app is run! (image company logo from website [[1](https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/References--Citations--Licenses)])
 
