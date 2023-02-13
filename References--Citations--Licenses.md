@@ -5,4 +5,4 @@
 3. Webpage of DENSO WAVE INCORPORATED's 'QR Code Generator', URL: https://www.qr-code-generator.com/
 
 # License
-* This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+* This project is licensed under the MIT License - see the [LICENSE](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/main/LICENSE) file for details.
