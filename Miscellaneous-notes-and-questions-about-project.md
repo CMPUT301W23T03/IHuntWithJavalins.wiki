@@ -6,3 +6,4 @@ then convert hashcode byte type to string type by using: str = String.valueOf(by
 
 # Misc questions
 * (a spot for any random questions for our TA about details of this project)
+* how do we set up our app (and/or firebase) to save login credentials so the app will skip login after initial sign-up/login
