@@ -18,6 +18,7 @@
 - Searching QR code is missing. Need to add it to the CRC cards.
 - TA said that we’ve done a good job on the CRC cards.
 - Need to work better on organizing the team meeting notes.
+- Pay attention to UI test cases. Have 2 people on testing the UI.
 
 
 ## Goals for Next Meeting
