@@ -8,7 +8,7 @@
 - [x] amoghmpanhale
 
 ## Discussion Notes
-- Need to have realistic data in your story boards, test cases, and demonstrations. Write “John Doe” or a name of the sort instead of theoretical data.
+- Need to have realistic data, test cases, and demonstrations. Write “John Doe” or a name of the sort instead of theoretical data.
 - Need a way to upload an existing image or a QR code. 
 - Need to add a way to show what the QR code is in the location. Additional details on the QR code. It should give some information and a way to save it. Suggestion was to add extra details about the QR code.
 - Remove login from implementation. Can keep it in the storyboard but don’t implement it in the project. Doesn’t need authentication. Only needs username identification.
