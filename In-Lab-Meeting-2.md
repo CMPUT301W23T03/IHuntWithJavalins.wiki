@@ -21,3 +21,4 @@
 
 
 ## Goals for Next Meeting
+- Bring a UML in the next meeting. He needs to see a UML.
