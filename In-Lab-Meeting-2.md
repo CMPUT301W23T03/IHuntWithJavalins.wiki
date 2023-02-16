@@ -8,6 +8,17 @@
 - [x] amoghmpanhale
 
 ## Discussion Notes
+- You need to have realistic data in your story boards, test cases, and demonstrations. Write “John Doe” or a name of the sort.
+- Need a way to upload an existing image or a QR code. 
+- Need to add a way to show what the QR code is in the location. Additional details on the QR code. It should give some information and a way to save it. Suggestion was to add extra details about the QR code.
+- Remove login from implementation. Can keep it in the storyboard but don’t implement it in the project. Doesn’t need authentication. Only needs username identification.
+- Contact information needs to be there.
+- Should have 3 meeting minutes by now for 3 weeks.
+- Need a meeting minute for every week
+- Don’t need DB connection for QR code. Merge the connector with the DB class.
+- Searching QR code is missing. Need to add it to the CRC cards.
+- TA said that we’ve done a good job on the CRC cards.
+- Need to work better on organizing the team meeting notes.
 
 
 ## Goals for Next Meeting
