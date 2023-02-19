@@ -1,5 +1,5 @@
-# Group Meeting In-Lab (February 8, 2023)
-## Member Attendance(Github Username)
+# February 8, 2023 - In-Lab Group Meeting
+## Member Attendance (Github Username)
 - [x] hblow
 - [x] hobranan
 - [x] VirajCommits
@@ -9,7 +9,7 @@
 
 ## Discussion Notes
 <ul>
-<li> The deliverables, even moreso for CRC and User Stories, need effort to ensure they are good and representative of the problem description.</li>
+<li> The deliverables, even more so for CRC and User Stories, need effort to ensure they are good and representative of the problem description.</li>
 <li> Divvy up the project work into twos(more or less) and step it up to finish part 2 deliverables by the due date. </li>
 </ul>
 
@@ -21,24 +21,8 @@
 
 
 
-# Group Meeting in Lab (February 11, 2023)
-## Member Attendance(Github Username)
-- [Present] hblow
-- [Present] hobranan
-- [Present] VirajCommits
-- [Present] Kshah10
-- [Present] TannerLH
-- [Present] amoghmpanhale
-
-## Discussion Notes
-Met up to discuss for Project Part 2. Viraj and Harrison worked on CRC cards, Khushi and Brandon worked on UI and storyboard case flow, Amogh and Tanner worked on user stories. We had both small group meetings with our partners and group meetings with all 6 of us present working together to discuss and put together the project part 2 in time.
-
-[Update] Everyone contributed equally!
-
-## Goals for Next Meeting
-
-# Group Meeting in Lab (February 15, 2023)
-## Member Attendance(Github Username)
+# February 11, 2023 - Out-Of-Lab Group Meeting
+## Member Attendance (Github Username)
 - [x] hblow
 - [x] hobranan
 - [x] VirajCommits
@@ -47,6 +31,26 @@ Met up to discuss for Project Part 2. Viraj and Harrison worked on CRC cards, Kh
 - [x] amoghmpanhale
 
 ## Discussion Notes
+Met up to discuss for Project Part 2. Viraj and Harrison worked on CRC cards, Khushi and Brandon worked on UI and storyboard case flow, Amogh and Tanner worked on user stories. We had both small group meetings with our partners and group meetings with all 6 of us present working together to discuss and put together the project part 2 in time.
+
+[Update] Everyone contributed equally!
+
+## Goals for Next Meeting
+<ul>
+<li> Complete all Part2 deliverables by the due date in good quality. </li>
+<li> Have any Part3 work and/or questions ready for the TA for Wednesday's meeting. </li>
+</ul>
+
+# February 15, 2023 - In-Lab Group Meeting
+## Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+## Part2 Deliverable's Feedback Notes
 - Need to have realistic data, test cases, and demonstrations. Write “John Doe” or a name of the sort instead of theoretical data.
 - Need a way to upload an existing image or a QR code. 
 - Need to add a way to show what the QR code is in the location. Additional details on the QR code. It should give some information and a way to save it. Suggestion was to add extra details about the QR code.
@@ -61,4 +65,7 @@ Met up to discuss for Project Part 2. Viraj and Harrison worked on CRC cards, Kh
 
 
 ## Goals for Next Meeting
-- Bring a UML in the next meeting. He needs to see a UML.
+<ul>
+<li> Bring a UML in the next meeting. He needs to see a UML. </li>
+<li> Have any Part3 work and/or questions ready for the TA for Wednesday's meeting. </li>
+</ul>
