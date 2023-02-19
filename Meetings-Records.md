@@ -22,7 +22,7 @@ Goals for Next Meeting
 
 
 # February 11, 2023 - Out-Of-Lab Group Meeting
-## Member Attendance (Github Username)
+Member Attendance (Github Username)
 - [x] hblow
 - [x] hobranan
 - [x] VirajCommits
@@ -30,19 +30,19 @@ Goals for Next Meeting
 - [x] TannerLH
 - [x] amoghmpanhale
 
-## Discussion Notes
+Discussion Notes
 Met up to discuss for Project Part 2. Viraj and Harrison worked on CRC cards, Khushi and Brandon worked on UI and storyboard case flow, Amogh and Tanner worked on user stories. We had both small group meetings with our partners and group meetings with all 6 of us present working together to discuss and put together the project part 2 in time.
 
 [Update] Everyone contributed equally!
 
-## Goals for Next Meeting
+Goals for Next Meeting
 <ul>
 <li> Complete all Part2 deliverables by the due date in good quality. </li>
 <li> Have any Part3 work and/or questions ready for the TA for Wednesday's meeting. </li>
 </ul>
 
 # February 15, 2023 - In-Lab Group Meeting
-## Member Attendance (Github Username)
+Member Attendance (Github Username)
 - [x] hblow
 - [x] hobranan
 - [x] VirajCommits
@@ -50,7 +50,7 @@ Met up to discuss for Project Part 2. Viraj and Harrison worked on CRC cards, Kh
 - [x] TannerLH
 - [x] amoghmpanhale
 
-## Part2 Deliverable's Feedback Notes
+Part2 Deliverable's Feedback Notes
 - Need to have realistic data, test cases, and demonstrations. Write “John Doe” or a name of the sort instead of theoretical data.
 - Need a way to upload an existing image or a QR code. 
 - Need to add a way to show what the QR code is in the location. Additional details on the QR code. It should give some information and a way to save it. Suggestion was to add extra details about the QR code.
@@ -64,7 +64,7 @@ Met up to discuss for Project Part 2. Viraj and Harrison worked on CRC cards, Kh
 - Pay attention to UI test cases. Have 2 people on the UI test cases and people on the UML.
 
 
-## Goals for Next Meeting
+Goals for Next Meeting
 <ul>
 <li> Bring a UML in the next meeting. He needs to see a UML. </li>
 <li> Have any Part3 work and/or questions ready for the TA for Wednesday's meeting. </li>
