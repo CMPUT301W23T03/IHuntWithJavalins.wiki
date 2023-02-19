@@ -41,7 +41,7 @@ Goals for Next Meeting
 <li> Have any Part3 work and/or questions ready for the TA for Wednesday's meeting. </li>
 </ul>
 
-# February 15, 2023 - In-Lab Group Meeting
+# February 15, 2023 - In-Lab Group Meeting (Part2 Deliverable's Feedback)
 Member Attendance (Github Username)
 - [x] hblow
 - [x] hobranan
