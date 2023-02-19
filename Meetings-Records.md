@@ -65,9 +65,11 @@ Part2 Deliverable's Feedback Notes
 - Need to work better on organizing the team meeting notes.
 - Pay attention to UI test cases. Have 2 people on the UI test cases and people on the UML.
 
+Project Work Allocations
+- Group decided to split work as UI/.xml and Backend/.java work; Half of team will work on each type.
+- Brandon will work on UI/.xml; Starting with title screen, sign-up page, homescreen, quick-navigation button/fragment, then work forward (in the same manner as the story flow path, e.g.).
+- Harrison will work on Backend/.java work.
 
 Goals for Next Meeting
-<ul>
-<li> Bring a UML in the next meeting. He needs to see a UML. </li>
-<li> Have any Part3 work and/or questions ready for the TA for Wednesday's meeting. </li>
-</ul>
+- Bring a UML in the next meeting. He needs to see a UML. </li>
+- Have any Part3 work and/or questions ready for reading week's meeting (if it happens during reading week).
