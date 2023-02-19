@@ -67,8 +67,8 @@ Part2 Deliverable's Feedback Notes
 
 Project Work Allocations
 - Group decided to split work as UI/.xml and Backend/.java work; Half of team will work on each type.
-- Brandon will work on UI/.xml; Starting with title screen, sign-up page, homescreen, quick-navigation button/fragment, then work forward (in the same manner as the story flow path, e.g.).
-- Harrison will work on Backend/.java work.
+- Brandon will work on UI/.xml stuff; Starting with title screen, sign-up page, homescreen, quick-navigation button/fragment, then work forward (in the same manner as the story flow path, e.g.).
+- Harrison will work on Backend/.java stuff.
 
 Goals for Next Meeting
 - Bring a UML in the next meeting. He needs to see a UML. </li>
