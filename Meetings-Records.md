@@ -1,2 +1,64 @@
-# Meetings Records
+# Group Meeting In-Lab (February 8, 2023)
+## Member Attendance(Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
 
+## Discussion Notes
+<ul>
+<li> The deliverables, even moreso for CRC and User Stories, need effort to ensure they are good and representative of the problem description.</li>
+<li> Divvy up the project work into twos(more or less) and step it up to finish part 2 deliverables by the due date. </li>
+</ul>
+
+## Goals for Next Meeting
+<ul>
+<li> Complete all deliverables by the due date in good quality. </li>
+<li> Have a meet up outside of the lab to consolidate our thoughts and work on the project. </li>
+</ul>
+
+
+
+# Group Meeting in Lab (February 11, 2023)
+## Member Attendance(Github Username)
+- [Present] hblow
+- [Present] hobranan
+- [Present] VirajCommits
+- [Present] Kshah10
+- [Present] TannerLH
+- [Present] amoghmpanhale
+
+## Discussion Notes
+Met up to discuss for Project Part 2. Viraj and Harrison worked on CRC cards, Khushi and Brandon worked on UI and storyboard case flow, Amogh and Tanner worked on user stories. We had both small group meetings with our partners and group meetings with all 6 of us present working together to discuss and put together the project part 2 in time.
+
+[Update] Everyone contributed equally!
+
+## Goals for Next Meeting
+
+# Group Meeting in Lab (February 15, 2023)
+## Member Attendance(Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+## Discussion Notes
+- Need to have realistic data, test cases, and demonstrations. Write “John Doe” or a name of the sort instead of theoretical data.
+- Need a way to upload an existing image or a QR code. 
+- Need to add a way to show what the QR code is in the location. Additional details on the QR code. It should give some information and a way to save it. Suggestion was to add extra details about the QR code.
+- Remove login from implementation. Can keep it in the storyboard but don’t implement it in the project. Doesn’t need authentication. Only needs username identification.
+- Contact information needs to be there in the app.
+- Should have 3 meeting minutes by now for 3 weeks, a meeting minute for every week
+- Don’t need DB connection for QR code in the CRC cards. Merge the connector with the DB class.
+- Searching QR code is missing. Need to add it to the CRC cards.
+- TA said that we’ve done a good job on the CRC cards.
+- Need to work better on organizing the team meeting notes.
+- Pay attention to UI test cases. Have 2 people on the UI test cases and people on the UML.
+
+
+## Goals for Next Meeting
+- Bring a UML in the next meeting. He needs to see a UML.
