@@ -37,6 +37,5 @@
 <ul> 
 <li><a href=https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Meetings-Records#february-8-2023---in-lab-group-meeting>February 8, 2023 - In-Lab Group Meeting</a> </li>
 <li><a href=https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Meetings-Records#february-11-2023---out-of-lab-group-meeting>February 11, 2023 - Out-Of-Lab Group Meeting</a> </li>
-<li><a href=https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Meetings-Records#february-15-2023---in-lab-group-meeting-part2-deliverables-feedback>February 8, 2023 - In-Lab Group Meeting</a> </li>
-<li><a href="https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/In-Lab-Meeting-2">February 15, 2023 - In-Lab Group Meeting (Part2 Deliverable's Feedback)</a> </li>
+<li><a href=https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Meetings-Records#february-15-2023---in-lab-group-meeting-part2-deliverables-feedback>February 15, 2023 - In-Lab Group Meeting (Part2 Deliverable's Feedback)</a> </li>
 </ul>
