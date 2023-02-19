@@ -24,6 +24,7 @@
 
 <li> Part 3 </li>
 <ul> 
+<li> *This project part focuses on a working prototype with about half of the requirements, BUT we should try to have all parts drafted so TA can give us feedback for everything. You must have some server connectivity working by this part.*</li>
 <li> Addressing Feedback: Address any TA feedback on the previous project part.</li>
 <li> Code Base of Prototype: Your source code will be inspected. The code should conform to some consistent coding convention. Your prototype should provide something tangible to the user, supporting about half the requirements. Maintain the source code in your source repository.</li>
 <li> Code Documentation: For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).</li>
