@@ -8,6 +8,7 @@ did method 2
 * https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.formbot.com%2Fqr-code-maker.php&psig=AOvVaw3ZLgYoe115Wh9J4su5sXbL&ust=1676826815159000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCJD_pefIn_0CFQAAAAAdAAAAABAE
 link to andorid symbol for icon
 'make my own qr symbol image android bot'
+* https://developers.google.com/ml-kit/vision/barcode-scanning/android#java how to use camera and barcode/qrcode detection in android studio
 
 # Misc questions
 * (a spot for any random questions for our TA about details of this project)
