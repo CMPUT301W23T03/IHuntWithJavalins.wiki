@@ -14,6 +14,7 @@
 |Displays the data in QRCode from QRCodeList from QRCodeController|QRCodeController|
 |Displays a button for deleting a QRCode from the Player(on click brings up a fragment for deletion validation). PlayerController handles deletion of QRCode from Player and if no Player has QRCode, QRCodeController handles deletion from database|PlayerController|
 |Displays a button for commenting on a QRCode(on click brings up a fragment for comment addition and confirmation). QRCodeController handles the addition|Code|
+|Displays button to search for a QRCode|QRCodeDB|
 | |Player|
 ## QRCodeController
 |Responsibilities|Collaborators|
@@ -21,16 +22,14 @@
 |Stores a QRCodeList on each QRCode in QRCodeDB|QRCodeDB|
 |Add/Delete QRCode item from QRCodeDB and updates QRCodeList and QRCodeActivity accordingly|QRCode|
 |Adds comments from Player to QRCode item in QRCodeDB and updates QRCodeList and QRCodeActivity accordingly|QRCodeActivity|
+|Searches the QRCode entered by the user in the firestorm database and returns the output, if its present|QRCodeDB|
 ## QRCodeDB
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Adds a QRCode to the Firestore Database|QRCodeDBConnector|
 |Edit/Delete a QRCode from the Firestore Database|QRCode|
 |Get unsorted/sorted QRCode data from the Firestore Database|QRCodeActivity|
-## QRCodeDBConnector
-|Responsibilities|Collaborators|
-|----------------|-------------|
-|Connects the application to the Firestore Database|QRCodeDB|
+|Adds a QRCode to the Firestore Database||
+|Connects the application to the Firestore Database||
 ## QRCodeMapActivity
 |Responsibilities|Collaborators|
 |----------------|-------------|
