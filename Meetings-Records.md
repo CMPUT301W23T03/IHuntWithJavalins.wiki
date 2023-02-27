@@ -88,7 +88,7 @@ Questions Discussed on our Design
 - What should the visual representation of the QR Code be? If we use AI for example how many images should we have prepared?
 - General format of the database, should we have Collection of Users who have Codes or something else?
 - Are comments local or universal(ie. If 2 people, John and Sam, have scanned the same QR code. If I comment on John's, is the comment local to John's scan or universal to both people).
-- How do we include maps SDK, since getting an API key requires and account with billing information?
+- How do we include maps SDK, since getting an API key requires an account with billing information?
 
 Project Work Allocations
 - Refer to the user story allocation in the project board, there may be new assignees to user stories as weekly meet ups continue(as some do visuals and others work on backend)
