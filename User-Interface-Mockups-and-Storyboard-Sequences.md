@@ -85,7 +85,7 @@
 * Your saved codes can be reached from the quick-navigation button <US 01.02.01>. Your code library consists of all your codes, which can be sorted by: point amount, name, and date acquired <US 01.04.01>. Clicking on a specific code line/name, will bring up that code's info page _(with the same information as mentioned in a previous storyboard photo)_ 
 * The code's deletion button (if pressed) will do a secondary prompt to see if you are serious about deleting; this prevents you from accidentally deleting a code after an accidental delete button click. <US 01.03.01>
 
-![](hhttps://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9075213ee3d0d83b3a76280219e926557a9c97b3/doc/New_Images/storyboard_geolocation2.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9075213ee3d0d83b3a76280219e926557a9c97b3/doc/New_Images/storyboard_geolocation2.png)
 
 * A map of nearby codes can be reached from the homescreen's 'check map...' button, or, using the quick-navigation button. The map shows your location pin and the location pins of nearby codes <US 05.02.01, US 06.01.01>.
 
