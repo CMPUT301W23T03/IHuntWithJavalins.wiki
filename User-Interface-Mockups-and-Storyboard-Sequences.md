@@ -59,8 +59,8 @@
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9075213ee3d0d83b3a76280219e926557a9c97b3/doc/New_Images/storyboard_signupORlogin2.png)
 
 * The start-page (app title page) will begin when you start the app; it will navigate to a Sign-up/Login screen (if you haven't signed up nor logged in).
-* The sign-up page asks for info like: username, email, password, phone number (for password reset extra security _(we can remove this is if outside the scope of our 301 project)_ ), and your regional location (for local scoreboard comparisons against other local players) <US 04.01.01>. 
-* The login page will ask for your username/email and password.  
+* The sign-up page asks for info like: username, email, password, _(we can remove this is if outside the scope of our 301 project)_ ), and your regional location (for local scoreboard comparisons against other local players) <US 04.01.01>. _(our app will disregard password and email for signup/login since we want to simplify the app to only have signup with just username, or, login with just username)_ 
+* The login page will ask for your username/email and password.  _(our app will disregard password and email for signup/login since we want to simplify the app to only have signup with just username, or, login with just username)_ 
 * Both sign-up and login prompts will navigate to the homescreen _(which will be explained in the following paragraph)_.
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9075213ee3d0d83b3a76280219e926557a9c97b3/doc/New_Images/storyboard_autologinANDnavigator2.png)
