@@ -73,3 +73,26 @@ Project Work Allocations
 Goals for Next Meeting
 - Bring a UML in the next meeting. He needs to see a UML. </li>
 - Have any Part3 work and/or questions ready for reading week's meeting (if it happens during reading week).
+
+# February 26, 2023 - Out-Of-Lab Group Meeting
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+Questions Discussed on our Design
+- Should Comment be just a string or another model class? How to store in database(subcollection of a document)?
+- What should the visual representation of the QR Code be? If we use AI for example how many images should we have prepared?
+- General format of the database, should we have Collection of Users who have Codes or something else?
+- Are comments local or universal(ie. If 2 people, John and Sam, have scanned the same QR code. If I comment on John's, is the comment local to John's scan or universal to both people).
+
+Project Work Allocations
+- Refer to the user story allocation in the project board, there may be new assignees to user stories as weekly meet ups continue(as some do visuals and others work on backend)
+
+Goals for Next Meeting
+- Make a database that links to some activity in the application(should be viewable by all members)
+- Finish the XML of the application
+- Finish starter functionality(ie. activities, classes, etc)
