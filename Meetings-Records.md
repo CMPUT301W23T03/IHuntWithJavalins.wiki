@@ -97,3 +97,27 @@ Goals for Next Meeting
 - Make a database that links to some activity in the application(should be viewable by all members)
 - Finish the XML of the application
 - Finish starter functionality(ie. activities, classes, etc)
+
+# March 1, 2023 - In Lab Meeting
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [ ] amoghmpanhale
+
+TA Tips:
+- Use constrained layout for XML
+- Integrate the user stories(prioritize), it's tough
+- if using ai generated images, need at minimum 20 for a decent demo
+- Add links to the UML next time, those are important(where a lot of the errors are prone)
+- Activities on top, controllers and database in middle, model on bottom(industry standard, don't have to follow but it would be good practice)
+- Bundles may be useful(just one possible implementation)
+- OpenStreetMap instead of google maps(open maps will be harder to use however, though it's open source and no need to worry about subscriptions)
+- If implementation not explicitly described by project description, implementation up to us(QR Code comments for example may be local or universal, up to us)
+
+Goals for Next Meeting:
+- Work on integrating user stories into application(since next week is the last meeting with TA get a decent amoutn done)
+- Finish the UML diagram
+
