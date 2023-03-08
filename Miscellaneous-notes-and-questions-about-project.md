@@ -19,3 +19,4 @@ Brandon:
 -set up bottom nav button (with back finsh() button)
 -testing atuo setup?
 -firebase handle 64 chars strings?
+-can you show us how to better handle constrained layout, since my app icons stretches across phone edge
