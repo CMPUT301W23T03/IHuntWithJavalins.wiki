@@ -14,3 +14,8 @@ link to andorid symbol for icon
 * (a spot for any random questions for our TA about details of this project)
 * how do we set up our app (and/or firebase) to save login credentials so the app will skip login after initial sign-up/login
 * how should we setup our branch protection?
+Brandon:
+-set up bundles
+-set up bottom nav button (with back finsh() button)
+-testing atuo setup?
+-firebase handle 64 chars strings?
