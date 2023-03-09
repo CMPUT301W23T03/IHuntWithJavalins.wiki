@@ -143,7 +143,7 @@ What you did:
 - Harrison:
    - created firebase for project.
 - Viraj:
-   - worked on code deletion functionality (button deletion) within viewing MyLibrary's specific codes, and attached that to firebase.
+   - worked on code deletion functionality (button deletion) within viewing MyLibrary's specific codes, and attached that to firebase (US: 1.03).
 
 What you are going to do (and any goals set for next meeting):
 - Brandon: 
