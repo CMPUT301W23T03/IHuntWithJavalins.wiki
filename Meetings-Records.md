@@ -121,7 +121,39 @@ Goals for Next Meeting:
 - Work on integrating user stories into application(since next week is the last meeting with TA get a decent amoutn done)
 - Finish the UML diagram
 
-# March 8, 2023 - In-Lab Group Meeting
+# March 7, 2023 - Out-of-Lab Group Meeting
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+What you did:
+- Brandon: 
+   - worked on main project to create functional activities just to get the project functionality started and have some root project to go off of.
+   - added maps functionality (OpenStreetMap) that can place points on map with info (name, points) and grab the phone's current lat/long.
+   - added camera functionality to app to capture code, use sha-256 conversion, extract name/points/hash into QRCode object, and display that on the app.
+   - added functionality to connect to firebase and (from lab5 template) update a listview that connects/updates to/from firebase and can added new qr codes (via camera)
+- Khushi:
+   - worked on updating UML
+- Amogh:
+   - worked on updating UML
+- Harrison:
+   - created firebase for project
+- Viraj:
+   - worked on code deletion functionality (button deletion) within viewing MyLibrary's specific codes, and attached that to firebase
+
+What you are going to do (and any goals set for next meeting):
+- Brandon: 
+   - trying to improve maps to grab other user's nearby codes
+   - trying to implement pictures to attach to a QRCode (along with Firebase Storage)
+
+Any obstacles in your way:
+- 
+
+# March 8, 2023 - In-Lab Group Meeting with TA
 Member Attendance (Github Username)
 - [x] hblow
 - [x] hobranan
