@@ -121,3 +121,37 @@ Goals for Next Meeting:
 - Work on integrating user stories into application(since next week is the last meeting with TA get a decent amoutn done)
 - Finish the UML diagram
 
+# March 8, 2023 - In-Lab Group Meeting
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+TA Notes:
+- Upcoming labs we will be meeting at 5pm, if professor decides in person, we will meet in person, otherwise TA will ask us for a vote on meeting online or in person.
+- Have to keep committing when you are coding(Important) as we are pretending to be working in a professional environment
+- Don't push on the last day, push throughout the week
+- For the UML, make sure you do not have more than 4 classes in a row(affects readability)
+- Divide UML into 3 layers, activities fragments UI stuff top layer, controllers middle layer, model classes bottom layer(Mentioned last meeting, good for organization)
+- UML identify types(ie. Inheritence, generalization, specialization, multiplicities, etc.)
+- Careful on composition, if connected by composition they have to be linked with one another ie. if one is lost, the other is also lost.
+- Whenever you have a one to many relationship, that representings a list(UML). Try not to be redundant as it already conveys the information graphically
+- Test cases important(Automated only for model classes as those are getters and setters)
+- Must use github actions for this project as well, UI testing also is important.
+- RelativeLayout or try padding would be worth looking into
+- We need weekly minutes on the wiki(Important), if throughout the week keep notes on it in the wiki
+
+Goals for Next Meeting:
+- Keep in sync with what everyone has been completing and get that work done
+- Better communication between team members throughout our creation process
+- Testing is very important so get to writing! Note we all should contribute to writing the testing if I remember.
+- Demoing project part 3 next week so be ready
+
+Needed for Monday(Project Part 3):
+- UML 100% complete
+- Test cases and functionality needed for that 50% user stories completed
+- The project part 3 description holds info on other requirements needed
+
