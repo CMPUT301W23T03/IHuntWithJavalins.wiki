@@ -152,7 +152,7 @@ What you are going to do (and any goals set for next meeting):
 
 Any obstacles in your way:
 - Maps is OpenStreetMap which has very little documentation; may have to switch to Google Maps later.
-- Hard to pinpoint. Project is still in infancy.
+- Hard to pinpoint specific obstacles. Project is still in infancy.
 
 # March 8, 2023 - In-Lab Group Meeting with TA
 Member Attendance (Github Username)
