@@ -133,24 +133,24 @@ Member Attendance (Github Username)
 What you did:
 - Brandon: 
    - worked on main project to create functional activities just to get the project functionality started and have some root project to go off of.
-   - added maps functionality (OpenStreetMap) that can place points on map with info (name, points) and grab the phone's current lat/long.
-   - added camera functionality to app to capture code, use sha-256 conversion, extract name/points/hash into QRCode object, and display that on the app.
-   - added functionality to connect to firebase and (from lab5 template) update a listview that connects/updates to/from firebase and can added new qr codes (via camera)
+   - added maps functionality (OpenStreetMap) that can place points on map with info (name, points) and grab the phone's current lat/long (US: 5.02, 6.01).
+   - added camera functionality to app to capture code, use sha-256 conversion, extract name/points/hash into QRCode object, and display that on the app (US: 1.01, 2.01, 2.05, 8.01).
+   - added functionality to connect to firebase and (from lab5 template) update a listview that connects/updates to/from firebase and can added new qr codes (via camera).
 - Khushi:
-   - worked on updating UML
+   - worked on updating UML.
 - Amogh:
-   - worked on updating UML
+   - worked on updating UML.
 - Harrison:
-   - created firebase for project
+   - created firebase for project.
 - Viraj:
-   - worked on code deletion functionality (button deletion) within viewing MyLibrary's specific codes, and attached that to firebase
+   - worked on code deletion functionality (button deletion) within viewing MyLibrary's specific codes, and attached that to firebase.
 
 What you are going to do (and any goals set for next meeting):
 - Brandon: 
-   - trying to improve maps to grab other user's nearby codes
-   - trying to implement pictures to attach to a QRCode (along with Firebase Storage)
+   - trying to improve maps to grab other user's nearby codes  (US: 5.02, 6.01).
+   - trying to implement pictures to attach to a QRCode (along with Firebase Storage) (US: 2.06).
 
-Any obstacles in your way:
+Any obstacles in your way?:
 - Maps is OpenStreetMap which has very little documentation; may have to switch to Google Maps later.
 - Hard to pinpoint specific obstacles. Project is still in infancy.
 
