@@ -174,7 +174,7 @@ TA Notes:
 - Whenever you have a one to many relationship, that representings a list(UML). Try not to be redundant as it already conveys the information graphically
 - Test cases important(Automated only for model classes as those are getters and setters)
 - Must use github actions for this project as well, UI testing also is important.
-- RelativeLayout or try padding would be worth looking into
+- Use RelativeLayout and/or 'padding' property to get xmls to fit on most screens
 - We need weekly minutes on the wiki(Important), if throughout the week keep notes on it in the wiki
 
 Goals for Next Meeting:
