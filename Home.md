@@ -51,6 +51,6 @@
 <li><a href=https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Meetings-Records#february-26-2023---out-of-lab-group-meeting>February 26, 2023 - Out-Of-Lab Group Meeting 2</a></li>
 <li><a href=https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Meetings-Records#march-1-2023---in-lab-meeting>March 1, 2023 - In-Lab Group Meeting 3</a></li>
 <li><a href=https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Meetings-Records#march-7-2023---out-of-lab-group-meeting>March 7, 2023 - Out-Of-Lab Group Meeting 3</a></li>
-<li><a href=https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Meetings-Records#march-8-2023---in-lab-group-meeting>March 8, 2023 - In-Lab Group Meeting 4</a></li>
+<li><a href=https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Meetings-Records#march-8-2023---in-lab-group-meeting-with-ta>March 8, 2023 - In-Lab Group Meeting with TA 4</a></li>
 <li><a href=https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/Meetings-Records#march-9-2023---out-of-lab-group-meeting>March 9, 2023 - Out-Of-Lab Group Meeting 4</a></li>
 </ul>
