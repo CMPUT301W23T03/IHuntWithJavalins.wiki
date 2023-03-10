@@ -188,3 +188,27 @@ Needed for Monday(Project Part 3):
 - Test cases and functionality needed for that 50% user stories completed
 - The project part 3 description holds info on other requirements needed
 
+# March 9, 2023 - Out-of-Lab Group Meeting
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+What you did:
+- Name: 
+   - Something (US: x.xx, x.xx).
+
+What you are going to do (and any goals set for next meeting):
+- Name: 
+   - Something (US: x.xx, x.xx).
+
+Any obstacles in your way?:
+- Name: 
+   - Something (US: x.xx, x.xx).
+
+Needed for Monday(Project Part 3):
+- The project part 3 description holds info on other requirements needed: 
+see project board or here: https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6767424
