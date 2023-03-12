@@ -188,7 +188,7 @@ Needed for Monday(Project Part 3):
 - Test cases and functionality needed for that 50% user stories completed
 - The project part 3 description holds info on other requirements needed
 
-# March 9, 2023 - Out-of-Lab Group Meeting
+# March 11, 2023 - Out-of-Lab Group Meeting
 Member Attendance (Github Username)
 - [x] hblow
 - [x] hobranan
@@ -198,14 +198,20 @@ Member Attendance (Github Username)
 - [x] amoghmpanhale
 
 What you did:
+- Brandon:
+   - Added title page (with example photos) and combined signup/signin activity to title and quick-nav (remembers user from shared preferences); combined quick-nav and homescreen (since it's redundant to keep separate); added photo checkbox and geolocation checkbox during code capture (photo is just static copy; photo capture still needs to be implemented); added photo view and geolocation view to codeview; combined viraj's delete popup-builder to the delete code functionality. (US: 1.02, 1.03, 4.01, 4.02, 8.02).
 - Name: 
    - Something (US: x.xx, x.xx).
 
 What you are going to do (and any goals set for next meeting):
+- Brandon:
+   - Satisfy part3 deliverables: complete feedback from TA; Add more app functionality to satisfy at least 12/23 US (probably US: codes within geoloc 5.02, profile with total points and total codes 4.01, 1.05, 1.06); javadocs; ui test cases and github actions; update UI mockups.
 - Name: 
    - Something (US: x.xx, x.xx).
 
 Any obstacles in your way?:
+- Brandon:
+   - the camera functionality seems to have a hard time switching from catching/scanning to caught 'new' vs 'already' caught (the camera seems to scan a code like 4 times; need to adjust code to only register once so it think it didnt already catch it when it actually did catch new codes); the map seems to refresh constantly which makes the back-button functionality frozen, some setting is needed in OSMaps to lower the refreshing rate or something); need to better setup local app data remembrance so that data transfer between activities can be simplified (and it better helps the MVC model).
 - Name: 
    - Something (US: x.xx, x.xx).
 
