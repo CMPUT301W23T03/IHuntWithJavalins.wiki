@@ -12,9 +12,9 @@
 * For the sake of our project, we are forgoing the password part
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_quicknav4.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9b20b1e9fdc6cf5dee6a07c8688b63a6863d1bf8/doc/New_Images/add_QR_code.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_camerascanning4.png)
 1. This screen is the landing page once logged in. This is where the users name, total points till now, and total codes scanned showed. By clicking the appropriate button we can navigate to other app features _(described later)_. <US 01.02.01, US 01.05.01, US 01.06.01>
-2. Can take picture of QR code ('grey rectangle with white-gridlines' represents the camera's view). <US 01.01.01>
+2. 'Scan Code' can take picture of QR code ('grey rectangle with white-gridlines' represents the camera's view). <US 01.01.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/62a047ffb2c3c2333ea7e6b9c44861b47712c410/doc/new/1.4.1.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/62a047ffb2c3c2333ea7e6b9c44861b47712c410/doc/new/1.7.1.png)
