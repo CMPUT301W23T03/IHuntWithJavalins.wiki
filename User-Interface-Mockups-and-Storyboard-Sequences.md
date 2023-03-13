@@ -26,33 +26,24 @@
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fa4caa8639d391c769a4103b9f88b95fb5cb0100/doc/new/removie_code.png)
 1. This page shows the captured code and information regarding name, points, and comments on it. <US 02.02.01, US 02.04.01> (code doesn't record actual text scanned <US 08.01.01>)
 2. User can added comments.
-3. User can delete code. <US 01.03.01>
-
+3. User can delete code.<US 01.03.01, US 09.01.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_map4.png)
 1. This page shows us where the users current location is (Purple) and shows the locations of other QR codes (Orange) <US 05.02.01, US 06.01.01, US 08.02.01> (map image reference [[4](https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/References--Citations--Licenses)])
-2. Scans for the QR code, but doesn't record actual code <US 08.01.01>
+
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_myCodes4.png)
+1. This show the user's own library of codes (more code information _(already seen above)_ can be accessed by clicking a code.
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_scoreboard4.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_otherUser4.png)
-1. This page displays scoreboard and we are also able to search different Ids <US 01.04.01, US 01.07.01><US 05.01.01>
-2. Can see additional information of users  <US 05.01.01, US 05.02.01, US 02.03.01>
-
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/70475f31bd388cd2f606d7f70e150aa43eb85e5f/doc/new/2.3.1.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/70475f31bd388cd2f606d7f70e150aa43eb85e5f/doc/new/2.4.1.png)
-1. This pages lets us browse QR codes that other players have scanned <US 02.03.01><US 02.04.01>
+1. This page displays scoreboard and we are also able to search different Ids <US 01.04.01, US 01.07.01, US 05.01.01>
+2. We can see also see additional information of users  <US 05.01.01, US 05.02.01, US 02.03.01>
+3. This page lets us browse QR codes that other players have scanned <US 02.03.01><US 02.04.01>
 
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/70475f31bd388cd2f606d7f70e150aa43eb85e5f/doc/new/2.4.1.png)
+1. This shows us our profile (with rankings).
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6d94145d2dfa0da086781d1c8594824f8f76219e/doc/new/5.1.1.png)
-3. The player can search other player by username <US 05.01.01>
-4. This page has different code names <US 02.05.01>
-
-
-
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b2180ec18e5e2297e694049adde83fbfb03b884c/doc/New_Images/comment.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fa4caa8639d391c769a4103b9f88b95fb5cb0100/doc/new/removie_code.png)
-1. We are able to comment on the generated picture <US 02.06.01>
-2. This page gives us the option to remove the generated code <US 01.03.01, US 09.01.01>
 
 # Storyboard Use-Case Sequence Diagrams
 * Diagrams of storyboard sequences in application; includes transitions between different states of the user interface (caused by the user manipulating the controls or providing input). The diagrams have references of the relevant requirements and show how they are all covered.
