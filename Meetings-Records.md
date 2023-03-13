@@ -203,6 +203,8 @@ What you did:
 
 - Khushi:
   - Worked on XML files, UML, US I was assigned to
+-Harrison:
+  - Created Player model class, PlayerDB QRCodeDB and DBConnection classes for firestore database accesses including functionality for retrieving player codes and sorting based on field in documents. Mainly worked on database design. Added testing for QRCode and Player model classes and part of PlayerDB testing. (US: 1.02.01, 04.02.01, 01.03.01, 01.01.01)
 
 
 What you are going to do (and any goals set for next meeting):
@@ -210,12 +212,16 @@ What you are going to do (and any goals set for next meeting):
    - Satisfy part3 deliverables: complete feedback from TA; Add more app functionality to satisfy at least 12/23 US (probably US: codes within geoloc 5.02, profile with total points and total codes 4.01, 1.05, 1.06); javadocs; ui test cases and github actions; update UI mockups.
 - Khushi: 
    - Help satisfy part3 deliverables
+- Harrison:
+   - Complete testing for PlayerDB and CodeDB then create CommentDB functionality for comment access in the database. 
 
 Any obstacles in your way?:
 - Brandon:
    - the camera functionality seems to have a hard time switching from catching/scanning to caught 'new' vs 'already' caught (the camera seems to scan a code like 4 times; need to adjust code to only register once so it think it didnt already catch it when it actually did catch new codes); the map seems to refresh constantly which makes the back-button functionality frozen, some setting is needed in OSMaps to lower the refreshing rate or something); need to better setup local app data remembrance so that data transfer between activities can be simplified (and it better helps the MVC model).
 - Khushi: 
    - need to adjust
+- Harrison:
+   - Better team communication to prevent us from doing the same parts of the project(happened twice for part 3). Understanding how to use lambda's better also would help as I am basing most of the database functionality off Well Fed project's functionality which uses lambdas. I also should set aside more time(or better manage it) to work on the project more consistently compared to part 3.
 
 Needed for Monday(Project Part 3):
 - The project part 3 description holds info on other requirements needed: 
