@@ -207,6 +207,9 @@ What you did:
 -Harrison:
   - Created Player model class, PlayerDB QRCodeDB and DBConnection classes for firestore database accesses including functionality for retrieving player codes and sorting based on field in documents. Mainly worked on database design. Added testing for QRCode and Player model classes and part of PlayerDB testing. (US: 1.02.01, 04.02.01, 01.03.01, 01.01.01)
 
+-Amogh:
+  - Added javadocs to existing project code. Worked with Khushi to design the UML diagram for an overview of the project. Worked on XML files and User stories I was assigned to.   
+
 
 What you are going to do (and any goals set for next meeting):
 - Brandon:
@@ -215,6 +218,11 @@ What you are going to do (and any goals set for next meeting):
    - Help satisfy part3 deliverables
 - Harrison:
    - Complete testing for PlayerDB and CodeDB then create CommentDB functionality for comment access in the database. 
+- Amogh:
+   - Help satisfy part 3 deliverables.
+   - Help implement MVC structure into project code.
+   - Complete junit and UI testing for Camera, Map, Leaderboard.
+   - Help update User Interface and functions for smoother performance.
 
 Any obstacles in your way?:
 - Brandon:
@@ -223,6 +231,8 @@ Any obstacles in your way?:
    - need to adjust
 - Harrison:
    - Better team communication to prevent us from doing the same parts of the project(happened twice for part 3). Understanding how to use lambda's better also would help as I am basing most of the database functionality off Well Fed project's functionality which uses lambdas. I also should set aside more time(or better manage it) to work on the project more consistently compared to part 3.
+- Amogh:
+   - Need for better team communication as 3 of us worked on the same part of the project which slowed down progress significantly. I should also reevaluate my usage of version control to avoid incompatibility between branches. 
 
 Needed for Monday(Project Part 3):
 - The project part 3 description holds info on other requirements needed: 
