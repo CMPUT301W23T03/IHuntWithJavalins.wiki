@@ -203,6 +203,7 @@ What you did:
 
 - Khushi:
   - Worked on XML files, UML, US I was assigned to
+
 -Harrison:
   - Created Player model class, PlayerDB QRCodeDB and DBConnection classes for firestore database accesses including functionality for retrieving player codes and sorting based on field in documents. Mainly worked on database design. Added testing for QRCode and Player model classes and part of PlayerDB testing. (US: 1.02.01, 04.02.01, 01.03.01, 01.01.01)
 
