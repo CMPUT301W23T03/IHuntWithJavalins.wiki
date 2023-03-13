@@ -4,12 +4,12 @@
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/3e7d72b6d55ce855a2d05850a691728af92df46b/doc/images/First_screen.png)
 * (Above picture): This is the first screen that will be displayed when app is run! (image company logo from website [[1](https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/References--Citations--Licenses)])
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/doc/New_Images/screenshot_login4.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b376910bce631c27b44daef0b702caedd6eafb5c/doc/New_Images/screenshot_signupsmall1.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_signup4.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_login4.png)
 * (Above picture, left): 1. Page to signup or login -> Once signed up or logged in, this page will skipped after opening app again <US 04.02.01>
 * (Above picture, middle): 2. Signup page -> Signing up with Email, Username, Password, Phone#, and Region (e.g. Edmonton, AB) <US 04.01.01>
-* (Above picture, right): 3. Login page -> Logging in with Username and Password <US 04.01.01>
+* (Above picture, right): 3. Login page -> Logging in with Username and Password <US 04.01.01> 
+* Once signed up or logged in, this page will skipped after opening app again <US 04.02.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/62a047ffb2c3c2333ea7e6b9c44861b47712c410/doc/new/first_page.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9b20b1e9fdc6cf5dee6a07c8688b63a6863d1bf8/doc/New_Images/add_QR_code.png)
