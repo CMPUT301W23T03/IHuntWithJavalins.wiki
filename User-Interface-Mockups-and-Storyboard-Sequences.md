@@ -24,8 +24,9 @@
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_commenting4.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_commentingConfirm4.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fa4caa8639d391c769a4103b9f88b95fb5cb0100/doc/new/removie_code.png)
-1. This page generates the picture and shows points
-2. More information regarding name, points, and comments given <US 02.02.01, US 02.04.01>
+1. This page shows the captured code and information regarding name, points, and comments on it. <US 02.02.01, US 02.04.01>
+2. User can added comments.
+3. User can delete code. <US 01.03.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/62a047ffb2c3c2333ea7e6b9c44861b47712c410/doc/new/1.4.1.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/62a047ffb2c3c2333ea7e6b9c44861b47712c410/doc/new/1.7.1.png)
