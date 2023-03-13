@@ -14,7 +14,17 @@
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_quicknav4.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_camerascanning4.png)
 1. This screen is the landing page once logged in. This is where the users name, total points till now, and total codes scanned showed. By clicking the appropriate button we can navigate to other app features _(described later)_. <US 01.02.01, US 01.05.01, US 01.06.01>
-2. 'Scan Code' can take picture of QR code ('grey rectangle with white-gridlines' represents the camera's view). <US 01.01.01>
+2. 'Scan Code' can take picture of QR code ('grey rectangle with white-gridlines' represents the camera's view). <US 01.01.01> (barcode image reference: [[2](https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/References--Citations--Licenses)])
+
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/valid_code.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/94ab38206e518e613f5f1bbb3e1e221eee8c6e26/doc/New_Images/generated_pic.png)
+1. This page indicated the QR code scanned is new code for the user <US 02.01.01>
+2. This page indicated the QR code scanned is an already caught code for the user
+
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/94ab38206e518e613f5f1bbb3e1e221eee8c6e26/doc/New_Images/generated_pic.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b2180ec18e5e2297e694049adde83fbfb03b884c/doc/New_Images/score_board_again.png)
+1. This page generates the picture and shows points
+2. More information regarding name, points, and comments given <US 02.02.01, US 02.04.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/62a047ffb2c3c2333ea7e6b9c44861b47712c410/doc/new/1.4.1.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/62a047ffb2c3c2333ea7e6b9c44861b47712c410/doc/new/1.7.1.png)
@@ -36,16 +46,6 @@
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/scanning_image.png)
 1. This page shows us where the users current location is (Purple) and shows the locations of other QR codes (Orange) <US 05.02.01, US 06.01.01, US 08.02.01> (map image reference [[4](https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/References--Citations--Licenses)])
 2. Scans for the QR code, but doesn't record actual code <US 08.01.01>
-
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/not_valid_code.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/valid_code.png)
-1. This page indicated the QR code scanned is invalid (barcode image reference: [[2](https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/References--Citations--Licenses)])
-2. This page indicated the QR code scanned is valid <US 02.01.01>
-
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/94ab38206e518e613f5f1bbb3e1e221eee8c6e26/doc/New_Images/generated_pic.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b2180ec18e5e2297e694049adde83fbfb03b884c/doc/New_Images/score_board_again.png)
-1. This page generates the picture and shows points
-2. More information regarding name, points, and comments given <US 02.02.01, US 02.04.01>
 
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b2180ec18e5e2297e694049adde83fbfb03b884c/doc/New_Images/comment.png)
