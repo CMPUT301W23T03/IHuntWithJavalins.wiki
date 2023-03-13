@@ -58,8 +58,8 @@
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/ebc7f5c3fe2c2a702721d70e738f07be96a41159/doc/New_Images/storyboard_autologinANDnavigator4.png)
 
 * When opening the app again after already being logged in, the start-page will automatically transition to your homescreen (no need to login again <US 04.02.01>).
-* The homescreen is your base page. It includes a summary display of your total amount of points and codes <US 01.05.01, US 01.06.01>; there is also a button for scanning a new code and for checking the map for nearby codes _(which will be described more in the next paragraph sections)_ .
-* This app also includes a permanently placed bottom quick-navigation banner button to give shortcuts for important screens (homescreen, camera for scanning codes, my code library, visual map of nearby codes, public scoreboards, and my profile page).
+* The homescreen is your base page. It includes a summary display of your total amount of points and codes <US 01.05.01, US 01.06.01>.
+* This app homescreen is the quick navigation, which includes: camera for scanning codes, my code library, visual map of nearby codes, public scoreboards, and my profile page)._(which will be described more in the next paragraph sections)_ 
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/ebc7f5c3fe2c2a702721d70e738f07be96a41159/doc/New_Images/storyboard_scanCodeANDcamera4.png)
 
