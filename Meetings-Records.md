@@ -227,3 +227,37 @@ Any obstacles in your way?:
 Needed for Monday(Project Part 3):
 - The project part 3 description holds info on other requirements needed: 
 see project board or here: https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6767424
+
+
+# Sprint Planning
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+Feb 26th Week:
+- Set a database that links to some activity in the application(should be viewable by all members)
+- Work and got done XML files on US that were assigned to each of us
+- Finish starter functionality(ie. activities, classes, etc)
+ 
+- Harrison: US 01.01.01, US 01.03.01
+- Brandon: US 01.01.01, US 01.06.01, US 02.02.01, US 02.01.01
+- Viraj: US 01.03.01, US 01.06.01
+- Khushi: US 01.01.01, US 02.06.01
+- Tanner: US 02.06.01, US 02.02.01
+- Amogh: US 02.01.01, US 02.06.01
+
+March 6th Week:
+- trying to improve maps to grab other user's nearby codes  (US: 5.02, 6.01)
+- trying to implement pictures to attach to a QRCode (along with Firebase Storage) (US: 2.06)
+- UML 100% complete
+- Test cases and functionality needed for that 50% user stories completed
+- Harrison: US 01.02.01, 05.01.01, 05.02.01
+- Brandon: US 04.01.01, US 04.02.01, US 06.01.01, US 05.02.01, US 08.01.01, US 02.05.01 
+- Viraj: US 02.04.01, US 07.01.01, US 05.01.01
+- Khushi: US 01.04.01, US 07.02.01, US 02.04.01, US 01.07.01
+- Tanner: US 04.01.01, US 04.02.01, US 02.04.01, US 02.05.01
+- Amogh: US 04.01.01, US 04.02.01, US 06.01.01
