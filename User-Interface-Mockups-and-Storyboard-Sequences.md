@@ -24,9 +24,14 @@
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_commenting4.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_commentingConfirm4.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fa4caa8639d391c769a4103b9f88b95fb5cb0100/doc/new/removie_code.png)
-1. This page shows the captured code and information regarding name, points, and comments on it. <US 02.02.01, US 02.04.01>
+1. This page shows the captured code and information regarding name, points, and comments on it. <US 02.02.01, US 02.04.01> (code doesn't record actual text scanned <US 08.01.01>)
 2. User can added comments.
 3. User can delete code. <US 01.03.01>
+
+
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_map4.png)
+1. This page shows us where the users current location is (Purple) and shows the locations of other QR codes (Orange) <US 05.02.01, US 06.01.01, US 08.02.01> (map image reference [[4](https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/References--Citations--Licenses)])
+2. Scans for the QR code, but doesn't record actual code <US 08.01.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_scoreboard4.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_otherUser4.png)
@@ -42,10 +47,6 @@
 3. The player can search other player by username <US 05.01.01>
 4. This page has different code names <US 02.05.01>
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/abfeef59ec3076261650de421900e2703df4a0e8/doc/New_Images/QR_map.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/scanning_image.png)
-1. This page shows us where the users current location is (Purple) and shows the locations of other QR codes (Orange) <US 05.02.01, US 06.01.01, US 08.02.01> (map image reference [[4](https://github.com/CMPUT301W23T03/IHuntWithJavalins/wiki/References--Citations--Licenses)])
-2. Scans for the QR code, but doesn't record actual code <US 08.01.01>
 
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b2180ec18e5e2297e694049adde83fbfb03b884c/doc/New_Images/comment.png)
