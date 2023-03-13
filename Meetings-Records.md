@@ -207,7 +207,7 @@ What you did:
 -Harrison:
   - Created Player model class, PlayerDB QRCodeDB and DBConnection classes for firestore database accesses including functionality for retrieving player codes and sorting based on field in documents. Mainly worked on database design. Added testing for QRCode and Player model classes and part of PlayerDB testing. (US: 1.02.01, 04.02.01, 01.03.01, 01.01.01)
 
--Amogh:
+- Amogh:
   - Added javadocs to existing project code. Worked with Khushi to design the UML diagram for an overview of the project. Worked on XML files and User stories I was assigned to.   
 
 
