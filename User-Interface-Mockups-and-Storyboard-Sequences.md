@@ -54,6 +54,7 @@
 * The sign-up page asks for info like: username, email, password, _(we can remove this is if outside the scope of our 301 project)_ ), and your regional location (for local scoreboard comparisons against other local players) <US 04.01.01>. _(our app will disregard password for signup/login since we want to simplify the app for the project)_ 
 * The login page will ask for your username, email, and password.
 * Both sign-up and login prompts will navigate to the homescreen (quick navigation) _(which will be explained in the following paragraph)_.
+* _For our app the sign-up and login are combined since password is removed so the both pages can function as the same (new user will say new user, but old user will say old user when signing up)_
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/ebc7f5c3fe2c2a702721d70e738f07be96a41159/doc/New_Images/storyboard_autologinANDnavigator4.png)
 
