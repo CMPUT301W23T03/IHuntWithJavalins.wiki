@@ -10,6 +10,7 @@
 * (Above picture, middle): 2. Signup page -> Signing up with Email, Username, Password, Phone#, and Region (e.g. Edmonton, AB) <US 04.01.01>
 * (Above picture, right): 3. Login page -> Logging in with Username and Password <US 04.01.01> 
 * Once signed up or logged in, this page will skipped after opening app again <US 04.02.01>
+* For the sake of our project, we are forgoing the password part
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/62a047ffb2c3c2333ea7e6b9c44861b47712c410/doc/new/first_page.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9b20b1e9fdc6cf5dee6a07c8688b63a6863d1bf8/doc/New_Images/add_QR_code.png)
