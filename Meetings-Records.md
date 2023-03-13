@@ -255,8 +255,9 @@ March 6th Week:
 - trying to implement pictures to attach to a QRCode (along with Firebase Storage) (US: 2.06)
 - UML 100% complete
 - Test cases and functionality needed for that 50% user stories completed
+
 - Harrison: US 01.02.01, 05.01.01, 05.02.01
-- Brandon: US 04.01.01, US 04.02.01, US 06.01.01, US 05.02.01, US 08.01.01, US 02.05.01 
+- Brandon: US 04.01.01, US 04.02.01, US 06.01.01, US 05.02.01, US 08.01.01, US 02.05.01
 - Viraj: US 02.04.01, US 07.01.01, US 05.01.01
 - Khushi: US 01.04.01, US 07.02.01, US 02.04.01, US 01.07.01
 - Tanner: US 04.01.01, US 04.02.01, US 02.04.01, US 02.05.01
