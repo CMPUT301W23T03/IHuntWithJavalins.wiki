@@ -72,7 +72,7 @@
 * You can touch the code picture/name after successfully scanning it (or click on the code name from your My Codes library _(explained in next section)_ ), to see further details of the code; This includes: generated name, picture (click name or picture to zoom in), hash code, point amount, date caught, any comments on this code (and a button to make comments) <US 02.02.01>, and a deletion button (if you want to remove this code). The buttons on the code's zoomed-in-photo page will allow you to view the geolocation and/or scenic-photo if you had their checkmarks selected during the code capture (or they would be greyed out, if you had them declined/unselected).
 * The code's generated image will be setup in a way that very little (or none) of database storage will be needed for keeping these images <US 09.01.01>.
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/9075213ee3d0d83b3a76280219e926557a9c97b3/doc/New_Images/storyboard_myCodesANDremove2.png)
+![](![image](https://user-images.githubusercontent.com/90360189/224839046-1cd6d959-0f57-42fa-9831-5474aca65c63.png))
 
 * Your saved codes can be reached from the code library button <US 01.02.01>. Your code library consists of all your codes, which can be sorted by: point amount, name, and date acquired <US 01.04.01>. Clicking on a specific code line/name, will bring up that code's info page _(with the same information as mentioned in a previous storyboard photo)_ 
 * The code's deletion button (if pressed) will do a secondary prompt to see if you are serious about deleting; this prevents you from accidentally deleting a code after an accidental delete button click. <US 01.03.01>
