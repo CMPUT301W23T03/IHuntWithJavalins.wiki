@@ -6,7 +6,7 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_signup4.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_login4.png)
-* (Above picture, middle): 2. Signup page -> Signing up with Email, Username, Password, Phone#, and Region (e.g. Edmonton, AB) <US 04.01.01>
+* (Above picture, middle): 2. Signup page -> Signing up with Email, Username, password and Region (e.g. Edmonton, AB) <US 04.01.01>
 * (Above picture, right): 3. Login page -> Logging in with Username and Password <US 04.01.01> 
 * Once signed up or logged in, this page will skipped after opening app again <US 04.02.01>
 * For the sake of our project, we are forgoing the password part
@@ -18,11 +18,12 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/8da78c027c6d1f492443ddbb6c80cdb97ae22852/doc/New_Images/valid_code.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/94ab38206e518e613f5f1bbb3e1e221eee8c6e26/doc/New_Images/generated_pic.png)
-1. This page indicated the QR code scanned is new code for the user <US 02.01.01>
-2. This page indicated the QR code scanned is an already caught code for the user
+1. This page indicated the QR code scanned is 'new' code for the user <US 02.01.01>
+2. This page indicated the QR code scanned is an 'already caught' code for the user.
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/94ab38206e518e613f5f1bbb3e1e221eee8c6e26/doc/New_Images/generated_pic.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/b2180ec18e5e2297e694049adde83fbfb03b884c/doc/New_Images/score_board_again.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_commenting4.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_commentingConfirm4.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/fa4caa8639d391c769a4103b9f88b95fb5cb0100/doc/new/removie_code.png)
 1. This page generates the picture and shows points
 2. More information regarding name, points, and comments given <US 02.02.01, US 02.04.01>
 
@@ -37,7 +38,7 @@
 2. This pages lets us check what other QR codes other players have scanned <US 02.04.01>
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/6d94145d2dfa0da086781d1c8594824f8f76219e/doc/new/5.1.1.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/bd03d13818cfcf7947941743e5767dd99e9882a9/doc/new/2.5.1.png)
+
 
 3. The player can search other player by username <US 05.01.01>
 4. This page has different code names <US 02.05.01>
