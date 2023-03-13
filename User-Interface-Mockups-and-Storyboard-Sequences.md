@@ -6,7 +6,7 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_signup4.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_login4.png)
-* (Above picture, middle): 2. Signup page -> Signing up with Email, Username, password and Region (e.g. Edmonton, AB) <US 04.01.01>
+* (Above picture, left): 2. Signup page -> Signing up with Email, Username, password and Region (e.g. Edmonton, AB) <US 04.01.01>
 * (Above picture, right): 3. Login page -> Logging in with Username and Password <US 04.01.01> 
 * Once signed up or logged in, this page will skipped after opening app again <US 04.02.01>
 * For the sake of our project, we are forgoing the password part
