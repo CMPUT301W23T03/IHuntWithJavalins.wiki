@@ -36,12 +36,12 @@
 
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_scoreboard4.png)
 ![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/7c9864e981b8ffbeb09b00c5c9eaf3b5937ee24f/doc/New_Images/screenshot_otherUser4.png)
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/70475f31bd388cd2f606d7f70e150aa43eb85e5f/doc/new/2.4.1.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/ebc7f5c3fe2c2a702721d70e738f07be96a41159/doc/New_Images/screenshot_otherUsersCodes4.png)
 1. This page displays scoreboard and we are also able to search different Ids <US 01.04.01, US 01.07.01, US 05.01.01>
 2. We can see also see additional information of users  <US 05.01.01, US 05.02.01, US 02.03.01>
 3. This page lets us browse QR codes that other players have scanned <US 02.03.01><US 02.04.01>
 
-![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/70475f31bd388cd2f606d7f70e150aa43eb85e5f/doc/new/2.4.1.png)
+![](https://github.com/CMPUT301W23T03/IHuntWithJavalins/blob/ebc7f5c3fe2c2a702721d70e738f07be96a41159/doc/New_Images/screenshot_profile4.png)
 1. This shows us our profile (with rankings).
 
 
