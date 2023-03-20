@@ -272,3 +272,24 @@ March 6th Week:
 - Khushi: US 01.04.01, US 07.02.01, US 02.04.01, US 01.07.01
 - Tanner: US 04.01.01, US 04.02.01, US 02.04.01, US 02.05.01
 - Amogh: US 04.01.01, US 04.02.01, US 06.01.01
+
+# March 19, 2023 - Out-of-Lab Group Meeting
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+What you did:
+- Brandon:
+   - Updated scoreboard activity use firebase (and added more users with codes to database to create a large enough scroeboard)
+
+What you are going to do (and any goals set for next meeting):
+- Brandon:
+   - Satisfy part4 deliverables: Add more app functionality to satisfy all US (probably US: codes within geoloc 5.02, profile with total points and total codes 4.01, 1.05, 1.06); github actions;
+
+Any obstacles in your way?:
+- Brandon:
+   - the camera functionality seems to have a hard time switching from catching/scanning to caught 'new' vs 'already' caught (the camera seems to scan a code like 4 times; need to adjust code to only register once so it think it didnt already catch it when it actually did catch new codes); the map seems to refresh constantly which makes the back-button functionality frozen, some setting is needed in OSMaps to lower the refreshing rate or something); need to better setup local app data remembrance so that data transfer between activities can be simplified (and it better helps the MVC model).
