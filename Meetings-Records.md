@@ -285,11 +285,17 @@ Member Attendance (Github Username)
 What you did:
 - Brandon:
    - Updated scoreboard activity use firebase (and added more users with codes to database to create a large enough scroeboard)
+- Harrison:
+   - Did not work on the project this week.
 
 What you are going to do (and any goals set for next meeting):
 - Brandon:
    - same as before: Satisfy part4 deliverables: Add more app functionality to satisfy all US (probably US: codes within geoloc 5.02, profile with total points and total codes 4.01, 1.05, 1.06); github actions;
+- Harrison: 
+   - Same as last meeting, finish testing classes and reviewing DB classes(adding commentDB if not already there)
 
 Any obstacles in your way?:
 - Brandon:
    - same as before: the camera functionality seems to have a hard time switching from catching/scanning to caught 'new' vs 'already' caught (the camera seems to scan a code like 4 times; need to adjust code to only register once so it think it didnt already catch it when it actually did catch new codes); the map seems to refresh constantly which makes the back-button functionality frozen, some setting is needed in OSMaps to lower the refreshing rate or something); need to better setup local app data remembrance so that data transfer between activities can be simplified (and it better helps the MVC model).
+- Harrison:
+   - Same as last meeting except in the immediete future there is a midterm I have to study for on monday.
