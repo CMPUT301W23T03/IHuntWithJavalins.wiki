@@ -299,3 +299,25 @@ Any obstacles in your way?:
    - same as before: the camera functionality seems to have a hard time switching from catching/scanning to caught 'new' vs 'already' caught (the camera seems to scan a code like 4 times; need to adjust code to only register once so it think it didnt already catch it when it actually did catch new codes); the map seems to refresh constantly which makes the back-button functionality frozen, some setting is needed in OSMaps to lower the refreshing rate or something); need to better setup local app data remembrance so that data transfer between activities can be simplified (and it better helps the MVC model).
 - Harrison:
    - Same as last meeting except in the immediete future there is a midterm I have to study for on monday.
+
+# March 22, 2023 - In-Lab Group Meeting
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [ ] TannerLH
+- [x] amoghmpanhale
+
+TA Tips:
+- Keep meeting minutes ongoing
+- After submission Wednesday same time presentation, 4 minutes(test the computer on the projector), in person, live demo
+- Demo test data should be realistic
+- Keep a video backup of the demo in case
+- Test cases do not need to be run for the demo
+- Demo is "selling the app" to the customer(walk them through all important user scenarios)
+- Prof will ask technical questions at the end
+- Could have 2 emulators on the screen to show how users interact with eachother or use an actual phone and project onto the emulator
+
+Next Meeting Tips:
+- Try to have everything done by next meeting!
