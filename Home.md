@@ -39,7 +39,7 @@
 
 <li> Part 4 </li>
 <ul> 
-<li> Placeholder </li>
+<li> Same as part3, but project must be done.</li>
 </ul>
 </ul>
 
