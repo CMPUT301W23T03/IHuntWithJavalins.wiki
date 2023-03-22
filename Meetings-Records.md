@@ -284,7 +284,7 @@ Member Attendance (Github Username)
 
 What you did:
 - Brandon:
-   - Updated scoreboard activity use firebase (and added more users with codes to database to create a large enough scroeboard)
+   - Updated scoreboard activity to use firebase (and added more users with codes to database to create a large enough scoreboard example)
 - Harrison:
    - Did not work on the project this week.
 
