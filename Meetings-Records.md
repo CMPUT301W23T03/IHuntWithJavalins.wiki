@@ -273,6 +273,24 @@ March 6th Week:
 - Tanner: US 04.01.01, US 04.02.01, US 02.04.01, US 02.05.01
 - Amogh: US 04.01.01, US 04.02.01, US 06.01.01
 
+# March 15, 2023 - In-Lab Group Meeting with TA
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+TA Notes:
+- TA will ask us for a vote on meeting online or in person.
+- It's important to have test cases.
+- Ta will help us figure out github actions issues (on Android CI yml)
+
+Goals for Next Meeting:
+- Set up leagues for rankings (like: gold, silver, bronze, initiate)
+- We can try to create code images using similar style as github user icons (Identicons); could help satisfy US 9.01, in addition to image one
+
 # March 19, 2023 - Out-of-Lab Group Meeting
 Member Attendance (Github Username)
 - [x] hblow
