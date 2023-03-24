@@ -339,3 +339,21 @@ TA Tips:
 
 Next Meeting Tips:
 - Try to have everything done by next meeting!
+
+# March 22, 2023 - Out-of-Lab Group Meeting
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+What you did:
+
+We discussed user stories that were done and user stories that needed to be finished before the next meeting. 
+We divided up the work equally
+Firstly, all user stories will be worked on, keeping in mind the MVC format
+Secondly, tests will be worked on + creating Javadocs for all written code
+Thirdly, Clean up of any code, UI visual, preparing for presentation
+
