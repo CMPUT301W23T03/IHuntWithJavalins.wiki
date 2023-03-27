@@ -374,9 +374,7 @@ What you did:
 
 What you are going to do (and any goals set for next meeting):
 - Brandon:
-   - see deliverables
-1. Feedback: -Set up leagues for rankings (like: gold, silver, bronze, initiate)
--We can try to create code images using similar style as github user icons (Identicons); could help satisfy US 9.01, in addition to image one
+   - see deliverables below
 
 Any obstacles in your way?:
 - Brandon:
