@@ -357,3 +357,56 @@ Firstly, all user stories will be worked on, keeping in mind the MVC format
 Secondly, tests will be worked on + creating Javadocs for all written code
 Thirdly, Clean up of any code, UI visual, preparing for presentation
 
+# March 26, 2023 - Out-of-Lab Group Meeting
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+What you did:
+- Brandon:
+   - Added photo grabbing functionality; added to maps the nearby codes (still need to filter out ones i own); updated xmls to have black background with gold letters and lots of centering layouts formatting; added comments functionality
+- Viraj:
+   - Added other user profile viewing from scoreboard; added ranking algorithms from other user's profile page
+
+What you are going to do (and any goals set for next meeting):
+- Brandon:
+   - see deliverables
+1. Feedback: -Set up leagues for rankings (like: gold, silver, bronze, initiate)
+-We can try to create code images using similar style as github user icons (Identicons); could help satisfy US 9.01, in addition to image one
+
+Any obstacles in your way?:
+- Brandon:
+   - just finishing the app in time
+
+Deliverables::
+1. Feedback: 
+- Set up leagues for rankings (like: gold, silver, bronze, initiate)
+- We can try to create code images using similar style as github user icons (Identicons); could help satisfy US 9.01, in addition to image one
+2. Code Base:
+- Set up code to be modular (low coupling, high cohesion); good practice of saving of model data in certain activities; references/citations of other code
+3. Code comments and Javadocs:
+- For each source file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
+4. Test Cases (Unit and UI)
+- Write runnable tests for your model (Unit) and control classes (UI). Provide intent tests for the requirements you have done (UI). Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
+5. UML diagram (using the MVC flavour from #2 Code Base)
+- Do this after code base is finalized (since this will reflect the code base) !
+- Update your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. Include notes on the use of design patterns among the classes.
+6. US-Story Product Backlog
+- Update the requirements as appropriate. All user stories are done at this checkpoint.
+7. User Interface Mockups and Storyboard Sequences
+- Do this after app is finalized (since this will reflect the final xml layouts) !
+- Update these diagrams as appropriate.
+8. Sprint (Out-of-lab) Meetings
+- Maintain a record of weekly work (did what, doing next, obstacles)
+9. Demo for TA and teacher
+- Do this after app is finalized (since this needs video copies of demo in case of android studio malfunction) !
+- Plan the 4 minute demo story!
+- Present an engaging demo. The final prototype should show the usability of its user interface and the degree to which its functionality fulfills the user's needs. All team members must contribute to the demo. This demo should have a logical flow in what is presented (following a story about what a user would naturally do, not just enumerating assorted features).
+10. Github use
+- Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks. Use GitHub. Your team repo must be self-contained, i.e., not link to external content that might change.
+
+
