@@ -407,4 +407,52 @@ Deliverables::
 10. Github use
 - Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks. Use GitHub. Your team repo must be self-contained, i.e., not link to external content that might change.
 
+# March 29, 2023 - In-Lab Group Meeting
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
 
+TA Comments:
+- Unit tests are without databases. He said they are dumb test cases with stuff like getters and setters. The thing about calculating qrcode score, testing the algorithm for that would be a unit test since the database is not involved the UI is not involved. Basically testing the structural business rules before connecting to the database those are unit tests.
+- Intent tests has to represent a user story. For part 3 there were 2 or 3 test cases and they were super long, don’t do that. There should be 1 test case for 1 user story. For example, saving the location with the QRCode.
+- Stub methods - try to bring your software in an environment so you can test it. Use them.
+- If you’re testing that you could save a location for a QRCode, you have to have a QRCode. That is a stub method.
+- There will be a lot of hard coding.
+- GitHub actions don’t matter as much don’t worry about it.
+- The estimation part is very important. The ranking estimation percentile thing. Not just what tank they are but also the percentile.
+- Do highlight it that this how we estimate it they will be interested in it
+- Use the word estimation so they know that you did estimation
+Tips for the demo:
+- Have to rehearse. If you don’t rehearse it will be very disorganized. At least decide the user stories to present first or at least decide the order of the user stories. Ideally everyone should present. It should be interactive. Ask questions to the audience. Some people add humor to engage the audience but be careful since it can become offensive. It will be in the lab.
+- People prepare a skit usually but that’s up to. Have some slides in your hand so you can say that this is the name of your project and these are the team members. Give them an idea of what the app is don’t just jump into the demo. Max 1 slide that says what the app is and then start demoing.
+- The questions are usually about what object oriented principles you followed, what was hardest about the project, prof can point anyone and ask what contributions to the project were.
+- There are a couple of design patterns. Say we follow TDD practice. Test Driven Development. There are design patterns for example singleton, observer, composite.
+- We have lots of observer pattern, adapter pattern
+- Android framework doesn’t allow you to nicely follow MVC but do your best
+- Will be asked questions about general knowledge about object oriented programming. Might ask about validation. Sometimes Dr. Hindle is in the mood and he might ask you add this many digits or this many users in your demo.
+- Extra user stories don’t present until the end. Present the most important user stories first.
+
+# April 2, 2023 - Out-of-Lab Group Meeting
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+What you did:
+- Brandon:
+   - Updated camera scanning alg (it was grabbing wrong ones sometimes); added ranking alg to Profile Activity; refined Scoreboard activity to show customized numbering depending on actual rank position (instead of arbitrary position); region button works with other button, but search will only find players and region button will reset search (to simplify hierarchy of positions); highest code button added; updated show 'other user profile' (ShowUserProfile) to be more like the 'my profile' (ProfileActivity) since shown information is nearly identical; updated xmls (new caught and others); added regional section for map (to better satisfy US5.02); added nicer date formatting to some activities; kept MyLibrary to use firebase instead of intent-extras (to grab data) since code deletion works better with firebase-method; changed title page and app icons and images
+
+What you are going to do (and any goals set for next meeting):
+- Brandon:
+   - complete the app US and deliverables! (see deliverables in Meeting Log March 26) (basically go through each US one by one and test its validity, and do the same for Deliverables)
+
+Any obstacles in your way?:
+- Brandon:
+   - just finishing the app and deliverables in time
