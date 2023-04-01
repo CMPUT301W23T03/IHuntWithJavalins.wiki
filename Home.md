@@ -39,7 +39,7 @@
 
 <li> Part 4 </li>
 <ul> 
-<li> Same as part3, but project must be done. Demo will be done in front of teacher (1 minute setup, 4 minutes demo {run through important US in a skit like format with 2+ devices}, 1 minute questions)</li>
+<li> Same as part3, but project must be done. Demo will be done in front of teacher (1 minute setup, 4 minutes demo {run through important US in a skit-like-format with 2+ devices}, 1 minute questions)</li>
 </ul>
 </ul>
 
