@@ -451,7 +451,7 @@ What you did:
 
 What you are going to do (and any goals set for next meeting):
 - Brandon:
-   - complete the app US and deliverables! (see deliverables in Meeting Log March 26) (basically go through each US one by one and test its validity, and do the same for Deliverables)
+   - complete the app US and deliverables! (see deliverables in Meeting Log March 26) (basically go through each US one by one and test its validity, and do the same for Deliverables); try some Materials UI on our app; for Demo prep: need to test projector with laptop (and magnifier with phone); need to make demo videos
 
 Any obstacles in your way?:
 - Brandon:
