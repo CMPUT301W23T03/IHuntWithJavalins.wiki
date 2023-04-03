@@ -456,15 +456,21 @@ What you did:
    - Updated camera scanning alg (it was grabbing wrong ones sometimes); added ranking alg to Profile Activity; refined Scoreboard activity to show customized numbering depending on actual rank position (instead of arbitrary position); region button works with other button, but search will only find players and region button will reset search (to simplify hierarchy of positions); highest code button added; updated show 'other user profile' (ShowUserProfile) to be more like the 'my profile' (ProfileActivity) since shown information is nearly identical; updated xmls (new caught and others); added regional section for map (to better satisfy US5.02); added nicer date formatting to some activities; kept MyLibrary to use firebase instead of intent-extras (to grab data) since code deletion works better with firebase-method; changed title page and app icons and images
 - Harrison:
    - Completed transferring functionality from activities to controllers where applicable, helped update the uml.
+- Khushi:
+    - Helped with the UI testing, formatted the app, went through all different User stories to make sure all were done, Updated UML
 
 What you are going to do (and any goals set for next meeting):
 - Brandon:
    - complete the app US and deliverables! (see deliverables in Meeting Log March 26) (basically go through each US one by one and test its validity, and do the same for Deliverables); try some Materials UI on our app; for Demo prep: need to test projector with laptop (and magnifier with phone); need to make demo videos
 - Harrison:
    - practice for the upcoming demo!
+- Khushi:
+    - Make sure everything is done before the due date. 
 
 Any obstacles in your way?:
 - Brandon:
    - just finishing the app and deliverables in time
 - Harrison:
    - just finishing the app and deliverables in time
+- Khushi:
+   - Intent testing had a few errors but was able to finish them
