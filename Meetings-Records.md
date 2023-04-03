@@ -473,7 +473,7 @@ Any obstacles in your way?:
 - Harrison:
    - just finishing the app and deliverables in time
 - Khushi:
-   - Intent testing had a few errors but was able to finish them
+   - Intent testing had a few errors but was able to finish them, didn't know which tests to write
 
 # Sprint Planning
 Member Attendance (Github Username)
