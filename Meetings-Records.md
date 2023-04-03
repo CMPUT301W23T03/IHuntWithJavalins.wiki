@@ -458,6 +458,8 @@ What you did:
    - Completed transferring functionality from activities to controllers where applicable, helped update the uml.
 - Khushi:
     - Helped with the UI testing, formatted the app, went through all different User stories to make sure all were done, Updated UML
+- Amogh:
+   - Implemented unique hashcode image visualization; added design patterns to code comments for ease of understanding; added javadoc generation capability for code; wrote unit tests for various non-app and non-database related methods; worked with Viraj to write further unit tests; provided aid with intent testing wherever possible; identified bugs in app and suggested methods to fix them. 
 
 What you are going to do (and any goals set for next meeting):
 - Brandon:
@@ -466,6 +468,8 @@ What you are going to do (and any goals set for next meeting):
    - practice for the upcoming demo!
 - Khushi:
     - Make sure everything is done before the due date. 
+- Amogh:
+   - Prepare for demo; clean bugs with final submission; review project in order to meet requirements before the deadline; complete class comments for javadoc generation in accordance with bug fixes; work with the team to plan out a good presentation after the submission.
 
 Any obstacles in your way?:
 - Brandon:
@@ -474,6 +478,8 @@ Any obstacles in your way?:
    - just finishing the app and deliverables in time
 - Khushi:
    - Intent testing had a few errors but was able to finish them, didn't know which tests to write
+- Amogh:
+   - I was not sure how to identify unit tests at first; I also faced a few local issues with my system while running them that involved my imports; Adapting the MonsterID from the owners' php implementation was also difficult.
 
 # Sprint Planning
 Member Attendance (Github Username)
