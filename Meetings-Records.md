@@ -457,7 +457,7 @@ What you did:
 - Harrison:
    - Completed transferring functionality from activities to controllers where applicable, helped update the uml.
 - Khushi:
-    - Helped with the UI testing, formatted the app, went through all different User stories to make sure all were done, Updated UML
+    - Helped with the UI testing, formatted the app, went through all different User stories to make sure all were done, Updated UML, worked with Tanner to further write the intent tests. Help make the PowerPoint presentation for the presentation itself. Fix any last min bugs and errors
 - Amogh:
    - Implemented unique hashcode image visualization; added design patterns to code comments for ease of understanding; added javadoc generation capability for code; wrote unit tests for various non-app and non-database related methods; worked with Viraj to write further unit tests; provided aid with intent testing wherever possible; identified bugs in app and suggested methods to fix them. 
 
@@ -467,7 +467,7 @@ What you are going to do (and any goals set for next meeting):
 - Harrison:
    - practice for the upcoming demo!
 - Khushi:
-    - Make sure everything is done before the due date. 
+    - Make sure the UML is 100% complete, make sure all tests run, make sure all the user stories are complete and change any small functionality if needed. work with team to plan out a good PTT presentation 
 - Amogh:
    - Prepare for demo; clean bugs with final submission; review project in order to meet requirements before the deadline; complete class comments for javadoc generation in accordance with bug fixes; work with the team to plan out a good presentation after the submission.
 - Viraj:
