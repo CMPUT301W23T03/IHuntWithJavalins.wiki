@@ -470,6 +470,9 @@ What you are going to do (and any goals set for next meeting):
     - Make sure everything is done before the due date. 
 - Amogh:
    - Prepare for demo; clean bugs with final submission; review project in order to meet requirements before the deadline; complete class comments for javadoc generation in accordance with bug fixes; work with the team to plan out a good presentation after the submission.
+- Viraj:
+    - Worked on Unit Tests for ScoreBoard modal class(and the subclasses).Collaborated with Amogh to write the rest of the unit tests
+
 
 Any obstacles in your way?:
 - Brandon:
@@ -480,6 +483,9 @@ Any obstacles in your way?:
    - Intent testing had a few errors but was able to finish them, didn't know which tests to write
 - Amogh:
    - I was not sure how to identify unit tests at first; I also faced a few local issues with my system while running them that involved my imports; Adapting the MonsterID from the owners' php implementation was also difficult.
+
+- Viraj
+   - Looking in how to write unit tests.But was able to figure out stuff.Made Player objects and added QRCodes and worked on from there.Then it was easy
 
 # Sprint Planning
 Member Attendance (Github Username)
