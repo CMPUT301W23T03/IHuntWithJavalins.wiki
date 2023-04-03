@@ -474,3 +474,26 @@ Any obstacles in your way?:
    - just finishing the app and deliverables in time
 - Khushi:
    - Intent testing had a few errors but was able to finish them
+
+# Sprint Planning
+Member Attendance (Github Username)
+- [x] hblow
+- [x] hobranan
+- [x] VirajCommits
+- [x] Kshah10
+- [x] TannerLH
+- [x] amoghmpanhale
+
+March 27th Week:
+- Finishing up controller classes, Intent testing, Unit testing, Comment class, and adding any small functionalities as needed
+- Finalize our UI  
+- Finishing up with any of the user stories we have left
+ 
+- Harrison: US 02.02.01, US 09.01.01 
+- Brandon: US 05.02.01, US 02.03.01, US 08.02.01, US 08.01.01
+- Viraj: US 02.06.01, US 05.01.01, US 07.02.01
+- Khushi: US 02.05.01, US 02.03.01, US 06.01.01
+- Tanner: US 01.07.01, US 02.04.01, US 02.06.01
+- Amogh: US 01.04.01, US 01.05.01, US 02.02.01
+
+
