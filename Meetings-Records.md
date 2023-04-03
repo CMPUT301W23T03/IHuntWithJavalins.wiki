@@ -371,14 +371,20 @@ What you did:
    - Added photo grabbing functionality; added to maps the nearby codes (still need to filter out ones i own); updated xmls to have black background with gold letters and lots of centering layouts formatting; added comments functionality
 - Viraj:
    - Added other user profile viewing from scoreboard; added ranking algorithms from other user's profile page
+- Harrison:
+   - Completed DB class testing and started converting activity functionality to use controllers where applicable
 
 What you are going to do (and any goals set for next meeting):
 - Brandon:
    - see deliverables below
+- Harrison:
+   - complete the conversion to using controller classes and test to make sure the functionality remains consistent before and after the change
 
 Any obstacles in your way?:
 - Brandon:
    - just finishing the app in time
+- Harrison:
+   - same as Brandon, the time crunch is hitting which should have been solved through better time management and planning earlier on.
 
 Deliverables::
 1. Feedback: 
@@ -448,11 +454,17 @@ Member Attendance (Github Username)
 What you did:
 - Brandon:
    - Updated camera scanning alg (it was grabbing wrong ones sometimes); added ranking alg to Profile Activity; refined Scoreboard activity to show customized numbering depending on actual rank position (instead of arbitrary position); region button works with other button, but search will only find players and region button will reset search (to simplify hierarchy of positions); highest code button added; updated show 'other user profile' (ShowUserProfile) to be more like the 'my profile' (ProfileActivity) since shown information is nearly identical; updated xmls (new caught and others); added regional section for map (to better satisfy US5.02); added nicer date formatting to some activities; kept MyLibrary to use firebase instead of intent-extras (to grab data) since code deletion works better with firebase-method; changed title page and app icons and images
+- Harrison:
+   - Completed transferring functionality from activities to controllers where applicable, helped update the uml.
 
 What you are going to do (and any goals set for next meeting):
 - Brandon:
    - complete the app US and deliverables! (see deliverables in Meeting Log March 26) (basically go through each US one by one and test its validity, and do the same for Deliverables); try some Materials UI on our app; for Demo prep: need to test projector with laptop (and magnifier with phone); need to make demo videos
+- Harrison:
+   - practice for the upcoming demo!
 
 Any obstacles in your way?:
 - Brandon:
+   - just finishing the app and deliverables in time
+- Harrison:
    - just finishing the app and deliverables in time
