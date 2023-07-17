@@ -1,13 +1,13 @@
 # Welcome to the IHuntWithJavalins wiki!
 ##  Team Members:
-| Github Name | Full Name | CCID |
-| ----------- | --------- | ---- |
-|hobranan | Brandon Hoynick | hoynick |
-|hblow | Harrison Low | hblow |
-|VirajCommits    |Viraj Murab    |murab    |
-|amoghmpanhale | Amogh Panhale |panhale |
-|KShah10 | Khushi Shah |khushi3 |
-|TannerLH    |Tanner Heise    |tlh    |
+| Github Name | Full Name |
+| ----------- | --------- |
+|hobranan | Brandon Hoynick |
+|hblow | Harrison Low |
+|VirajCommits    |Viraj Murab    |
+|amoghmpanhale | Amogh Panhale |
+|KShah10 | Khushi Shah |
+|TannerLH    |Tanner Heise    |
 ## Project Deliverables:
 <ul> 
 <li> Part 1 </li>
